@@ -1,31 +1,33 @@
 <?php
 require_once 'koneksi.php';
 
-if (!isset($_SESSION['user_id'])) {
+$email = trim($_GET['email'] ?? '');
+
+if (empty($email)) {
     http_response_code(401);
-    echo json_encode(['status' => 'unauthorized', 'message' => 'Sesi belum login']);
+    echo json_encode(['status' => 'unauthorized', 'message' => 'Email sesi tidak ditemukan']);
     exit;
 }
 
-$userId = $_SESSION['user_id'];
-
 try {
-    $stmt = $pdo->prepare("SELECT id, nama, email, learning_stage, xp FROM users WHERE id = ?");
-    $stmt->execute([$userId]);
+    $stmt = $pdo->prepare("SELECT id, nama, email, learning_stage, xp FROM users WHERE email = ?");
+    $stmt->execute([$email]);
     $user = $stmt->fetch();
 
     if (!$user) {
-        http_response_code(404);
-        echo json_encode(['status' => 'error', 'message' => 'Pengguna tidak ditemukan']);
+        http_response_code(401);
+        echo json_encode(['status' => 'unauthorized', 'message' => 'Pengguna tidak ditemukan']);
         exit;
     }
+
+    $userId = (int)$user['id'];
 
     // Ambil daftar achievement
     $stmtAch = $pdo->prepare("SELECT achievement_code FROM user_achievements WHERE user_id = ?");
     $stmtAch->execute([$userId]);
     $achievements = $stmtAch->fetchAll(PDO::FETCH_COLUMN);
 
-    // Ambil riwayat aktivitas terakhir (terbaru di atas)
+    // Ambil riwayat aktivitas terakhir
     $stmtAct = $pdo->prepare("SELECT title, xp, UNIX_TIMESTAMP(created_at) * 1000 AS timestamp FROM user_activities WHERE user_id = ? ORDER BY id DESC LIMIT 20");
     $stmtAct->execute([$userId]);
     $activities = $stmtAct->fetchAll();
@@ -33,7 +35,7 @@ try {
     echo json_encode([
         'status' => 'success',
         'user' => [
-            'id' => (int)$user['id'],
+            'id' => $userId,
             'nama' => $user['nama'],
             'email' => $user['email'],
             'learning_stage' => (int)$user['learning_stage'],
@@ -46,4 +48,3 @@ try {
     http_response_code(500);
     echo json_encode(['status' => 'error', 'message' => 'Gagal memuat data pengguna.']);
 }
-?>

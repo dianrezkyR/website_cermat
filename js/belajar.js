@@ -9,17 +9,18 @@ function getUnlockedStage() {
 
 // Helper: Kirim progres ke backend PHP (api/update_progress.php)
 async function syncProgressToServer(payload) {
+    const email = localStorage.getItem('cermat_user_email') || '';
     try {
-        const res = await fetch('api/update_progress.php', {
+        const res = await fetch(`${API_URL}/update_progress.php`, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(payload)
+            body: JSON.stringify({ ...payload, email })
         });
         if (res.ok) {
             return await res.json();
         }
     } catch (err) {
-        // Fallback aman jika dibuka secara lokal tanpa server PHP
+        // Fallback aman
     }
     return null;
 }
@@ -72,7 +73,8 @@ async function catatLevelSelesai(levelNum, judulLevel, nextStage, achievementCod
 document.addEventListener('DOMContentLoaded', async () => {
     // Sinkronkan stage terbaru dari database MySQL saat membuka halaman
     try {
-        const res = await fetch('api/get_user_data.php');
+        const sessionEmail = localStorage.getItem('cermat_user_email') || '';
+        const res = await fetch(`${API_URL}/get_user_data.php?email=${encodeURIComponent(sessionEmail)}`);
         if (res.ok) {
             const data = await res.json();
             if (data.status === 'success' && data.user) {

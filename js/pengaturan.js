@@ -5,10 +5,18 @@ document.addEventListener('DOMContentLoaded', async () => {
         document.body.classList.add('dark-mode');
     }
 
-    // 2. SINKRONISASI DATA PENGGUNA DARI BACKEND PHP (api/get_user_data.php)
+    // 2. CEK SESI LOGIN DARI LOCALSTORAGE
+    const sessionEmail = (localStorage.getItem('cermat_user_email') || '').trim();
+    if (!sessionEmail) {
+        window.location.href = 'login.html';
+        return;
+    }
+
+    // 3. SINKRONISASI DATA PENGGUNA DARI BACKEND PHP (api/get_user_data.php)
     try {
-        const res = await fetch('api/get_user_data.php');
+        const res = await fetch(`${API_URL}/get_user_data.php?email=${encodeURIComponent(sessionEmail)}`);
         if (res.status === 401) {
+            localStorage.removeItem('cermat_user_email');
             window.location.href = 'login.html';
             return;
         }
@@ -25,32 +33,29 @@ document.addEventListener('DOMContentLoaded', async () => {
             }
         }
     } catch (err) {
-        // Fallback aman menggunakan localStorage jika dibuka tanpa server PHP
+        // Fallback aman menggunakan localStorage jika server sedang tidak terjangkau
     }
 
-    // 3. MUAT DATA PENGGUNA, HURUF AVATAR, LEVEL & STATISTIK PROFIL
-    const savedName = (localStorage.getItem('cermat_user_name') || 'Kiki').trim();
-    const savedEmail = (localStorage.getItem('cermat_user_email') || 'kiki@gmail.com').trim();
-    const initialLetter = savedName ? savedName.charAt(0).toUpperCase() : 'K';
+    // 4. MUAT DATA PENGGUNA, HURUF AVATAR, LEVEL & STATISTIK PROFIL
+    const savedName = (localStorage.getItem('cermat_user_name') || 'Pengguna').trim();
+    const savedEmail = sessionEmail;
+    const initialLetter = savedName ? savedName.charAt(0).toUpperCase() : 'U';
 
     const stage = parseInt(localStorage.getItem('cermat_learning_stage') || '1', 10);
     const hasLangkahPertama = localStorage.getItem('cermat_ach_langkah_pertama') === 'true';
 
-    // Hitung materi selesai (13 materi total, latihan dikecualikan)
     const matL1 = Math.min(4, Math.max(0, stage - 1));
     const matL2 = Math.min(3, Math.max(0, stage - 6));
     const matL3 = Math.min(3, Math.max(0, stage - 10));
     const matL4 = Math.min(3, Math.max(0, stage - 14));
     const totalMateriSelesai = matL1 + matL2 + matL3 + matL4;
 
-    // Hitung jumlah level yang sudah tuntas (dari 4 level)
     let levelSelesai = 0;
     if (stage >= 6) levelSelesai++;
     if (stage >= 10) levelSelesai++;
     if (stage >= 14) levelSelesai++;
     if (stage >= 18) levelSelesai++;
 
-    // Level aktif saat ini (1 - 4)
     let currentLevel = 1;
     if (stage >= 14) currentLevel = 4;
     else if (stage >= 10) currentLevel = 3;
@@ -58,7 +63,6 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     const totalAchievement = hasLangkahPertama ? 1 : 0;
 
-    // Update Sidebar di semua halaman (Huruf Awal Avatar, Nama, Level)
     document.querySelectorAll('.user-avatar').forEach((el) => {
         el.textContent = initialLetter;
     });
@@ -69,11 +73,9 @@ document.addEventListener('DOMContentLoaded', async () => {
         el.textContent = `Level ${currentLevel}`;
     });
 
-    // Isi input nama di halaman pengaturan.html
     const inputNama = document.getElementById('input-nama');
     if (inputNama) inputNama.value = savedName;
 
-    // Update elemen di halaman profil.html
     const profilAvatar = document.getElementById('profil-avatar');
     const profilName = document.getElementById('profil-name');
     const profilEmail = document.getElementById('profil-email');
@@ -94,11 +96,10 @@ document.addEventListener('DOMContentLoaded', async () => {
     if (statMateriSelesai) statMateriSelesai.textContent = `${totalMateriSelesai}/13`;
     if (statAchievement) statAchievement.textContent = `${totalAchievement}`;
 
-    // 4. LOGIKA SWITCH TAMPILAN (MODE GELAP ON/OFF)
+    // 5. LOGIKA SWITCH TAMPILAN (MODE GELAP ON/OFF)
     const toggleDark = document.getElementById('toggle-dark-mode');
     if (toggleDark) {
         toggleDark.checked = isDarkMode;
-
         toggleDark.addEventListener('change', function () {
             if (this.checked) {
                 document.body.classList.add('dark-mode');
@@ -110,7 +111,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         });
     }
 
-    // 5. LOGIKA SIMPAN PERUBAHAN NAMA KE MYSQL (api/update_profile.php)
+    // 6. LOGIKA SIMPAN PERUBAHAN NAMA KE MYSQL (api/update_profile.php)
     const formProfil = document.getElementById('form-ubah-profil');
     if (formProfil) {
         formProfil.addEventListener('submit', async function (e) {
@@ -122,10 +123,10 @@ document.addEventListener('DOMContentLoaded', async () => {
             }
 
             try {
-                const res = await fetch('api/update_profile.php', {
+                const res = await fetch(`${API_URL}/update_profile.php`, {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({ nama: namaBaru })
+                    body: JSON.stringify({ email: sessionEmail, nama: namaBaru })
                 });
                 const data = await res.json();
 
@@ -145,7 +146,6 @@ document.addEventListener('DOMContentLoaded', async () => {
                     alert(data.message || 'Gagal memperbarui nama.');
                 }
             } catch (err) {
-                // Fallback jika offline
                 localStorage.setItem('cermat_user_name', namaBaru);
                 const hurufBaru = namaBaru.charAt(0).toUpperCase();
                 document.querySelectorAll('.user-avatar').forEach((el) => (el.textContent = hurufBaru));
@@ -155,7 +155,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         });
     }
 
-    // 6. LOGIKA POP-UP MODAL KELUAR DARI AKUN (api/logout.php)
+    // 7. LOGIKA POP-UP MODAL KELUAR DARI AKUN
     const modalKeluar = document.getElementById('modal-keluar');
     const btnBukaModal = document.getElementById('btn-buka-modal-keluar');
     const btnBatal = document.getElementById('btn-batal-keluar');
@@ -176,12 +176,11 @@ document.addEventListener('DOMContentLoaded', async () => {
     if (btnKeluar) {
         btnKeluar.addEventListener('click', async () => {
             try {
-                await fetch('api/logout.php', { method: 'POST' });
+                await fetch(`${API_URL}/logout.php`, { method: 'POST' });
             } catch (err) {
                 // Abaikan jika offline
             }
 
-            // Pertahankan preferensi mode gelap, bersihkan cache akun
             const keepDark = localStorage.getItem('cermat_dark_mode');
             localStorage.clear();
             if (keepDark) {

@@ -36,8 +36,8 @@ document.addEventListener('DOMContentLoaded', () => {
             return;
         }
 
-        try {
-            const res = await fetch('api/login.php', {
+    try {
+            const response = await fetch(`${API_URL}/login.php`, {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({
@@ -45,7 +45,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     password: password
                 })
             });
-            const data = await res.json();
+            const data = await response.json();
 
             if (data.status === 'success') {
                 localStorage.setItem('cermat_user_name', data.user.nama);
@@ -58,6 +58,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 alert(data.message || 'Email atau password salah.');
             }
         } catch (err) {
+            console.error('Error login:', err);
             alert('Tidak dapat terhubung ke server PHP. Pastikan Apache & MySQL aktif.');
         }
     });

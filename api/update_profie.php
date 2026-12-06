@@ -1,21 +1,21 @@
 <?php
 require_once 'koneksi.php';
 
-if (!isset($_SESSION['user_id'])) {
-    http_response_code(401);
-    echo json_encode(['status' => 'unauthorized', 'message' => 'Sesi belum login']);
-    exit;
-}
-
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     http_response_code(405);
     echo json_encode(['status' => 'error', 'message' => 'Metode tidak diizinkan']);
     exit;
 }
 
-$userId = $_SESSION['user_id'];
 $data = json_decode(file_get_contents('php://input'), true);
+$email = trim($data['email'] ?? '');
 $namaBaru = trim($data['nama'] ?? '');
+
+if (empty($email)) {
+    http_response_code(401);
+    echo json_encode(['status' => 'unauthorized', 'message' => 'Sesi belum login']);
+    exit;
+}
 
 if (empty($namaBaru)) {
     http_response_code(400);
@@ -24,8 +24,8 @@ if (empty($namaBaru)) {
 }
 
 try {
-    $stmt = $pdo->prepare("UPDATE users SET nama = ? WHERE id = ?");
-    $stmt->execute([$namaBaru, $userId]);
+    $stmt = $pdo->prepare("UPDATE users SET nama = ? WHERE email = ?");
+    $stmt->execute([$namaBaru, $email]);
 
     echo json_encode([
         'status' => 'success',
@@ -36,4 +36,3 @@ try {
     http_response_code(500);
     echo json_encode(['status' => 'error', 'message' => 'Gagal memperbarui nama.']);
 }
-?>
