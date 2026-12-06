@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level 4: Konsekuensi Keputusan - CERMAT</title>
+    <link rel="stylesheet" href="dist/output.css">
+    <link rel="stylesheet" href="src/mobile_fix.css?v=20">
+</head>
+<body class="dashboard-body">
+
+    <!-- Sidebar Kiri -->
+    <aside class="sidebar">
+        <div class="sidebar-top">
+            <div class="sidebar-logo">
+                <img src="assets/images/logo.png" alt="Logo CERMAT" class="sidebar-logo-img">
+                <span class="sidebar-logo-text">CERMAT</span>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="beranda.html" class="sidebar-item">Beranda</a>
+                <a href="belajar.html" class="sidebar-item-active">Belajar</a>
+                <a href="kalkulator.html" class="sidebar-item">Kalkulator Keuangan</a>
+                <a href="progress.html" class="sidebar-item">Progres Saya</a>
+                <a href="achievement.html" class="sidebar-item">Achievement</a>
+                <a href="profil.html" class="sidebar-item">Profil</a>
+            </nav>
+        </div>
+        <div class="sidebar-bottom">
+            <nav class="sidebar-nav">
+                <a href="pengaturan.html" class="sidebar-item">Pengaturan</a>
+                <a href="bantuan.html" class="sidebar-item">Bantuan</a>
+            </nav>
+            <div class="user-pill">
+                <div class="user-pill-info">
+                    <div class="user-avatar">A</div>
+                    <div>
+                        <p class="user-name" id="sidebar-user-name">Kiki</p>
+                        <p class="user-level">Level 1</p>
+                    </div>
+                </div>
+                <a href="index.html" title="Keluar" class="btn-logout"></a>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Konten Utama -->
+    <main class="dashboard-main">
+        <div class="breadcrumb-nav">
+            <a href="belajar.html" class="breadcrumb-link">Belajar</a> &gt;
+            <a href="belajar.html" class="breadcrumb-link">Level 4</a> &gt;
+            <span class="breadcrumb-current">Konsekuensi Keputusan</span>
+        </div>
+
+        <div class="detail-card">
+            <img src="assets/image/level 4.png" alt="Konsekuensi Keputusan" class="detail-banner">
+
+            <h1 class="detail-title">Konsekuensi Keputusan</h1>
+            <p class="detail-subtitle">Setiap pilihan punya akibat</p>
+
+            <p class="detail-paragraph">
+                Setiap keputusan keuangan memiliki konsekuensi, baik positif maupun negatif, yang akan dirasakan di masa depan. Memahami konsekuensi sebelum bertindak membantu kamu membuat keputusan yang lebih bertanggung jawab.
+            </p>
+
+            <h3 class="detail-section-heading">Contoh Kehidupan Sehari-hari</h3>
+            <div class="detail-highlight-box">
+                Karena memilih menghabiskan seluruh uang bulanan di awal bulan, Galih harus meminjam uang temannya untuk transportasi di akhir bulan.
+            </div>
+
+            <h3 class="detail-section-heading">Yang Perlu Kamu Ingat</h3>
+            <ul class="detail-checklist">
+                <li>Pikirkan dampak jangka pendek maupun jangka panjang dari sebuah keputusan</li>
+                <li>Konsekuensi tidak selalu langsung terasa saat itu juga.</li>
+                <li>Belajar dari konsekuensi masa lalu membantu keputusan berikutnya lebih baik.</li>
+            </ul>
+
+            <h3 class="detail-section-heading">Contoh Kasus</h3>
+            <div class="detail-highlight-box">
+                Setelah mengalami kehabisan uang di pertengahan bulan sebanyak tiga kali, Putri akhirnya mulai mencatat pengeluaran agar bisa memprediksi konsekuensinya.
+            </div>
+
+            <div class="detail-actions">
+                <button type="button" onclick="selesaikanMateri(17, 'level4-latihan.html')" class="btn-detail-primary">
+                    Masteri sudah diselesaikan
+                </button>
+                <a href="belajar.html" class="btn-detail-secondary">Kembali Ke Belajar</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/pengaturan.js"></script>
+    <script src="js/belajar.js"></script>
+</body>
+</html>

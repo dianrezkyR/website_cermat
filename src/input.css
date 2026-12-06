@@ -1,0 +1,2699 @@
+/* ==========================================================================
+   1. RESET & GLOBAL STYLES
+   ========================================================================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #F4FAF8;
+  color: #1E293B;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button, input {
+  font-family: inherit;
+}
+
+/* ==========================================================================
+   1. LANDING PAGE (2 LAYAR PENUH / DIPERBESAR + ANIMASI 30 FRAME)
+   ========================================================================== */
+.landing-body {
+  background-color: #ffffff;
+  color: #0F172A;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* --- LAYAR 1: NAVBAR + HERO (100VH FULL SCREEN) --- */
+.landing-screen-one {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.landing-navbar {
+  height: 84px;
+  background-color: #ffffff;
+  padding: 0 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+}
+
+.landing-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+}
+
+.landing-brand-logo {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.landing-brand-text {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #0E5B54;
+  letter-spacing: 0.02em;
+}
+
+.landing-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+}
+
+.btn-nav-masuk {
+  background-color: #146E65;
+  color: #ffffff;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 0.6rem 1.75rem;
+  border-radius: 9999px;
+  text-decoration: none;
+  transition: background-color 0.2s;
+}
+
+.btn-nav-masuk:hover {
+  background-color: #0E5B54;
+}
+
+.btn-nav-daftar {
+  background-color: #ffffff;
+  color: #146E65;
+  border: 1.5px solid #146E65;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 0.55rem 1.65rem;
+  border-radius: 9999px;
+  text-decoration: none;
+  transition: background-color 0.2s;
+}
+
+.btn-nav-daftar:hover {
+  background-color: #F0FDF9;
+}
+
+/* Hero Section Diperbesar Mengisi Sisa Layar 1 */
+.landing-hero {
+  flex: 1;
+  background: linear-gradient(180deg, #0D5C54 0%, #3F9E93 65%, #8ECAC2 100%);
+  padding: 3rem 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+}
+
+.hero-left {
+  max-width: 580px;
+  color: #ffffff;
+}
+
+.hero-title {
+  font-size: 3.15rem;
+  font-weight: 800;
+  line-height: 1.18;
+  margin-bottom: 1.25rem;
+  letter-spacing: -0.01em;
+}
+
+.hero-subtitle {
+  font-size: 1.25rem;
+  line-height: 1.65;
+  color: #E6F7F5;
+  margin-bottom: 2.5rem;
+  max-width: 520px;
+}
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  gap: 1.125rem;
+  flex-wrap: wrap;
+}
+
+.btn-hero-primary {
+  background-color: #ffffff;
+  color: #0E5B54;
+  font-size: 1rem;
+  font-weight: 800;
+  padding: 1rem 2.35rem;
+  border-radius: 1rem;
+  text-decoration: none;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn-hero-primary:hover {
+  background-color: #F8FAFC;
+  transform: translateY(-2px);
+}
+
+.btn-hero-secondary {
+  background-color: #216E66;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 1rem 2.35rem;
+  border-radius: 1rem;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn-hero-secondary:hover {
+  background-color: #185751;
+  transform: translateY(-2px);
+}
+
+.hero-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end; /* Menggeser maskot lebih ke kanan */
+  padding-right: 2rem;          /* Jarak aman dari tepi kanan layar */
+  transform: translate(36px, -32px); /* Menggeser maskot sedikit ke kanan dan mengangkatnya */
+}
+
+.hero-mascot-anim {
+  width: 1800px !important;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  user-select: none;
+  pointer-events: none;
+}
+
+/* --- LAYAR 2: FITUR ("TIGA CARA CERMAT MEMBANTUMU") + FOOTER --- */
+.landing-screen-two {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #ffffff;
+}
+
+.landing-features-section {
+  flex: 1;
+  padding: 5rem 6% 4rem 6%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.features-heading {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #0F172A;
+  margin-bottom: 0.5rem;
+}
+
+.features-subheading {
+  font-size: 1rem;
+  color: #475569;
+  margin-bottom: 3rem;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.feature-box {
+  background-color: #ffffff;
+  border: 1px solid #E2E8F0;
+  border-radius: 1.25rem;
+  padding: 2.25rem 2rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 230px;
+}
+
+.feature-pill {
+  background-color: #93B5B0;
+  color: #ffffff;
+  font-size: 0.775rem;
+  font-weight: 600;
+  padding: 0.35rem 1.35rem;
+  border-radius: 9999px;
+  margin-bottom: 1.5rem;
+}
+
+.feature-box-title {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #0F172A;
+  margin-bottom: 0.75rem;
+}
+
+.feature-box-desc {
+  font-size: 0.9rem;
+  color: #64748B;
+  line-height: 1.6;
+}
+
+/* Footer Bawah */
+.landing-footer {
+  background-color: #0E5B54;
+  color: #ffffff;
+  padding: 3.5rem 6% 2rem 6%;
+}
+
+.footer-top-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 2.5rem;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.footer-brand-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.footer-logo-img {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+
+.footer-logo-text {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.footer-brand-desc {
+  font-size: 0.85rem;
+  color: #C7E3DF;
+  line-height: 1.6;
+  max-width: 260px;
+}
+
+.footer-col-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 1.15rem;
+}
+
+.footer-links-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.footer-link {
+  color: #E2F1EF;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-link:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.footer-bottom-copy {
+  text-align: center;
+  font-size: 0.8rem;
+  color: #C7E3DF;
+  padding-top: 1.5rem;
+}
+
+
+/* ==========================================================================
+   4. HALAMAN LOGIN & DAFTAR (REGISTER)
+   ========================================================================== */
+.auth-body {
+  background-color: #0E5B54;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.auth-wrapper {
+  width: 100%;
+  max-width: 1100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4rem;
+}
+
+.auth-left {
+  flex: 1;
+  color: #ffffff;
+}
+
+.auth-left-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.auth-left-logo-img {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
+
+.auth-left-logo-text {
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: #ffffff;
+}
+
+.auth-left-title {
+  font-size: 2.75rem;
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.auth-left-desc {
+  font-size: 0.95rem;
+  color: #CCECE6;
+  line-height: 1.6;
+  margin-top: 1rem;
+  max-width: 460px;
+}
+
+.auth-card {
+  width: 450px;
+  background-color: #ffffff;
+  border-radius: 1.5rem;
+  padding: 2.5rem;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2);
+  flex-shrink: 0;
+}
+
+.auth-card-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0F172A;
+  margin-bottom: 0.25rem;
+}
+
+.auth-card-subtitle {
+  font-size: 0.8rem;
+  color: #64748B;
+  margin-bottom: 1.5rem;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #334155;
+  margin-bottom: 0.35rem;
+}
+
+.form-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  background-color: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  font-size: 0.875rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-input:focus {
+  border-color: #146E65;
+}
+
+.input-password-wrapper {
+  position: relative;
+}
+
+.btn-toggle-pwd {
+  position: absolute;
+  right: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #64748B;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.forgot-link-wrapper {
+  text-align: right;
+  margin-bottom: 1rem;
+}
+
+.forgot-link {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #475569;
+}
+
+.forgot-link:hover {
+  color: #0E5B54;
+}
+
+.btn-auth-submit {
+  width: 100%;
+  background-color: #146E65;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.875rem;
+  padding: 0.85rem;
+  border-radius: 0.75rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-auth-submit:hover {
+  background-color: #0E5B54;
+}
+
+.auth-divider {
+  position: relative;
+  margin: 1.5rem 0;
+  text-align: center;
+  border-top: 1px solid #E2E8F0;
+}
+
+.auth-divider-text {
+  position: absolute;
+  top: -9px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #ffffff;
+  padding: 0 0.75rem;
+  font-size: 0.75rem;
+  color: #94A3B8;
+}
+
+.btn-google-login {
+  width: 100%;
+  border: 1px solid #CBD5E1;
+  background-color: #ffffff;
+  color: #334155;
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 0.65rem;
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-google-login:hover {
+  background-color: #F8FAFC;
+}
+
+.terms-wrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.terms-checkbox {
+  margin-top: 0.2rem;
+  accent-color: #146E65;
+}
+
+.terms-label {
+  font-size: 0.7rem;
+  color: #64748B;
+  line-height: 1.3;
+}
+
+.auth-footer-note {
+  text-align: center;
+  font-size: 0.75rem;
+  color: #64748B;
+  margin-top: 1.5rem;
+}
+
+.auth-footer-link {
+  font-weight: 700;
+  color: #0F172A;
+}
+
+.auth-footer-link:hover {
+  color: #0E5B54;
+}
+
+
+/* ==========================================================================
+   5. HALAMAN BERANDA (DASHBOARD)
+   ========================================================================== */
+.dashboard-body {
+  background-color: #F4FAF8;
+  height: 100vh;          /* Mengunci tinggi halaman setinggi layar */
+  overflow: hidden;       /* Mematikan scroll bawaan browser secara keseluruhan */
+  display: flex;
+}
+
+.sidebar {
+  width: 250px;
+  background-color: #0E5B54;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.25rem;
+  flex-shrink: 0;
+  height: 100vh;          /* Setinggi viewport */
+  overflow-y: auto;       /* Hanya scroll jika kursor berada di atas sidebar */
+}
+
+.sidebar-top {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.sidebar-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  padding: 0.25rem 0.5rem;
+}
+
+.sidebar-logo-img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.sidebar-logo-text {
+  font-weight: 800;
+  font-size: 1.25rem;
+  letter-spacing: 0.025em;
+  color: #ffffff;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.625rem 0.75rem;
+  border-radius: 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #CCECE6;
+  transition: background-color 0.2s;
+}
+
+.sidebar-item:hover {
+  background-color: #1A6D65;
+  color: #ffffff;
+}
+
+.sidebar-item-active {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.625rem 0.75rem;
+  border-radius: 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  background-color: #2D7A72;
+  color: #ffffff;
+}
+
+.sidebar-bottom {
+  padding-top: 1.5rem;
+  border-top: 1px solid #146E65;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.user-pill {
+  background-color: #186C63;
+  padding: 0.75rem;
+  border-radius: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.user-pill-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.user-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: #E9D5FF;
+  color: #6B21A8;
+  font-weight: 700;
+  font-size: 0.875rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.user-name {
+  font-weight: 700;
+  font-size: 0.75rem;
+  color: #ffffff;
+}
+
+.user-level {
+  font-size: 0.625rem;
+  color: #99CEC7;
+}
+
+.btn-logout {
+  color: #99CEC7;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.btn-logout:hover {
+  color: #ffffff;
+}
+
+.dashboard-main {
+  flex: 1;
+  padding: 2rem 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  height: 100vh;          /* Setinggi viewport */
+  overflow-y: auto;       /* Beranda bisa di-scroll mandiri */
+}
+
+.dashboard-banner {
+  background-color: #18786F;
+  color: #ffffff;
+  padding: 2rem 2.5rem;
+  border-radius: 1.5rem;
+  position: relative;
+}
+
+.dashboard-banner-title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  line-height: 1.3;
+  margin-bottom: 0.5rem;
+}
+
+.dashboard-banner-desc {
+  font-size: 0.85rem;
+  color: #CCECE6;
+  line-height: 1.5;
+  margin-bottom: 1.25rem;
+  max-width: 600px;
+}
+
+.btn-banner-start {
+  background-color: #ffffff;
+  color: #18786F;
+  font-weight: 700;
+  font-size: 0.875rem;
+  padding: 0.625rem 1.5rem;
+  border-radius: 0.75rem;
+  border: none;
+  cursor: pointer;
+}
+
+.dashboard-section-title {
+  font-size: 1.125rem;
+  font-weight: 800;
+  color: #0F172A;
+  margin-bottom: 1rem;
+}
+
+.grid-3-col {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.grid-2-col {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+.dashboard-feature-card {
+  background-color: #ffffff;
+  padding: 1.25rem;
+  border-radius: 1rem;
+  border: 1px solid #F1F5F9;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+}
+
+.dashboard-card-icon {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  margin-bottom: 0.75rem;
+}
+
+.dashboard-card-title {
+  font-weight: 700;
+  font-size: 0.875rem;
+  color: #0F172A;
+  margin-bottom: 0.25rem;
+}
+
+.dashboard-card-desc {
+  font-size: 0.75rem;
+  color: #64748B;
+  line-height: 1.4;
+}
+
+.progress-widget-card {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  border: 1px solid #F1F5F9;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.progress-stats-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.progress-stat-box {
+  background-color: #E6F4F1;
+  padding: 1rem;
+  border-radius: 0.75rem;
+}
+
+.progress-stat-num {
+  font-size: 1.125rem;
+  font-weight: 800;
+  color: #0F172A;
+}
+
+.progress-stat-label {
+  font-size: 0.7rem;
+  color: #64748B;
+  font-weight: 500;
+}
+
+.progress-bar-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.progress-bar-label {
+  font-size: 0.75rem;
+  color: #64748B;
+  font-weight: 500;
+}
+
+.progress-bar-track {
+  width: 100%;
+  height: 10px;
+  background-color: #F1F5F9;
+  border-radius: 9999px;
+  overflow: hidden;
+  padding: 2px;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background-color: #D8B4FE;
+  border-radius: 9999px;
+  width: 25%;
+}
+
+.level-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.level-item-active {
+  background-color: #99CEC7;
+  padding: 1rem;
+  border-radius: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #99CEC7;
+}
+
+.level-item-locked {
+  background-color: #ffffff;
+  padding: 1rem;
+  border-radius: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #E2E8F0;
+}
+
+.level-item-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.level-icon {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.level-icon-locked {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  opacity: 0.4;
+}
+
+.level-title-active {
+  font-weight: 700;
+  font-size: 0.875rem;
+  color: #0F172A;
+}
+
+.level-subtitle-active {
+  font-size: 0.75rem;
+  color: #334155;
+}
+
+.level-title-locked {
+  font-weight: 700;
+  font-size: 0.875rem;
+  color: #334155;
+}
+
+.level-subtitle-locked {
+  font-size: 0.75rem;
+  color: #94A3B8;
+}
+
+.badge-percent {
+  background-color: rgba(255,255,255,0.8);
+  color: #0F172A;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.25rem 0.75rem;
+  border-radius: 0.75rem;
+}
+
+.badge-locked {
+  background-color: #E2E8F0;
+  color: #64748B;
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 0.25rem 0.75rem;
+  border-radius: 0.75rem;
+}
+
+.dashboard-large-card {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  border: 1px solid #F1F5F9;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+}
+
+.dashboard-large-card-icon {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  margin-bottom: 0.75rem;
+}
+
+/* ==========================================================================
+   6. HALAMAN BELAJAR & DETAIL MATERI
+   ========================================================================== */
+.learn-header-title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #0F172A;
+  margin-bottom: 0.25rem;
+}
+
+.learn-header-subtitle {
+  font-size: 0.85rem;
+  color: #64748B;
+  margin-bottom: 2rem;
+}
+
+.level-badge-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.level-number-circle {
+  width: 42px;
+  height: 42px;
+  background-color: #18786F;
+  color: #ffffff;
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 1.125rem;
+  flex-shrink: 0;
+}
+
+.level-header-title {
+  font-size: 1rem;
+  font-weight: 800;
+  color: #0F172A;
+}
+
+.level-header-subtitle {
+  font-size: 0.75rem;
+  color: #64748B;
+}
+
+.learn-card-active {
+  background-color: #3BB5A8;
+  color: #ffffff;
+  padding: 1rem 1.25rem;
+  border-radius: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+  text-decoration: none;
+}
+
+.learn-card-active:hover {
+  background-color: #32A498;
+  transform: translateY(-1px);
+}
+
+.learn-card-locked {
+  background-color: #ffffff;
+  padding: 1rem 1.25rem;
+  border-radius: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #E2E8F0;
+  margin-bottom: 0.75rem;
+}
+
+.learn-card-dashed {
+  background-color: #F0FDF8;
+  padding: 1rem 1.25rem;
+  border-radius: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1.5px dashed #A3D6CE;
+  margin-bottom: 0.75rem;
+}
+
+.learn-card-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.learn-card-icon {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+}
+
+.learn-card-icon-locked {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+  opacity: 0.35;
+}
+
+.learn-card-title-active {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.learn-card-desc-active {
+  font-size: 0.75rem;
+  color: #E6F7F5;
+}
+
+.learn-card-title-locked {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #334155;
+}
+
+.learn-card-desc-locked {
+  font-size: 0.75rem;
+  color: #94A3B8;
+}
+
+.level-locked-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.level-locked-icon {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 0.75rem;
+}
+
+/* Detail Page Styles */
+.breadcrumb-container {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #0E5B54;
+  margin-bottom: 1.5rem;
+}
+
+.breadcrumb-link {
+  color: #0E5B54;
+}
+
+.breadcrumb-link:hover {
+  text-decoration: underline;
+}
+
+.breadcrumb-current {
+  color: #64748B;
+  font-weight: 500;
+}
+
+.detail-card {
+  background-color: #ffffff;
+  border-radius: 1.5rem;
+  padding: 2rem;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.detail-banner-img {
+  width: 100%;
+  max-height: 220px;
+  object-fit: cover;
+  border-radius: 1.25rem;
+}
+
+.detail-title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #0F172A;
+  margin-bottom: 0.25rem;
+}
+
+.detail-subtitle {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #475569;
+}
+
+.detail-paragraph {
+  font-size: 0.875rem;
+  color: #475569;
+  line-height: 1.6;
+}
+
+.detail-section-heading {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #0F172A;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.detail-callout-box {
+  background-color: #C0E6E0;
+  padding: 1.25rem 1.5rem;
+  border-radius: 1rem;
+  font-size: 0.85rem;
+  color: #1E3A36;
+  line-height: 1.6;
+}
+
+.detail-checklist {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  list-style: none;
+}
+
+.detail-checklist-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.625rem;
+  font-size: 0.875rem;
+  color: #475569;
+}
+
+.detail-actions-group {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.btn-detail-completed {
+  background-color: #146E65;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.875rem;
+  padding: 0.85rem 2rem;
+  border-radius: 1rem;
+  border: none;
+  cursor: pointer;
+  flex: 1;
+  text-align: center;
+}
+
+.btn-detail-back {
+  background-color: #ffffff;
+  color: #0F172A;
+  border: 1px solid #CBD5E1;
+  font-weight: 600;
+  font-size: 0.875rem;
+  padding: 0.85rem 2rem;
+  border-radius: 1rem;
+  cursor: pointer;
+  flex: 1;
+  text-align: center;
+  text-decoration: none;
+}
+
+.btn-detail-back:hover {
+  background-color: #F8FAFC;
+}
+
+/* ==========================================================================
+   7. HALAMAN KALKULATOR KEUANGAN
+   ========================================================================== */
+.calc-header-title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #0E5B54;
+  margin-bottom: 0.25rem;
+}
+
+.calc-header-subtitle {
+  font-size: 0.875rem;
+  color: #475569;
+  margin-bottom: 2rem;
+}
+
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.calc-card {
+  background-color: #ffffff;
+  border-radius: 1.25rem;
+  padding: 1.75rem;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+  display: flex;
+  flex-direction: column;
+}
+
+.calc-card-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #0F172A;
+  margin-bottom: 0.5rem;
+}
+
+.calc-card-desc {
+  font-size: 0.8rem;
+  color: #64748B;
+  line-height: 1.4;
+  margin-bottom: 1.25rem;
+  min-height: 2.5rem;
+}
+
+.calc-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+
+.calc-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.calc-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #146E65;
+}
+
+.calc-input {
+  width: 100%;
+  padding: 0.65rem 0.875rem;
+  border-radius: 0.75rem;
+  background-color: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  font-size: 0.8rem;
+  color: #334155;
+  outline: none;
+}
+
+.calc-input::placeholder {
+  color: #A0AEC0;
+}
+
+.btn-calc {
+  width: 100%;
+  background-color: #146E65;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.875rem;
+  padding: 0.75rem;
+  border-radius: 0.75rem;
+  border: none;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  transition: background-color 0.2s;
+}
+
+.btn-calc:hover {
+  background-color: #0E5B54;
+}
+
+/* ==========================================================================
+   KOTAK HASIL DI DALAM MASING-MASING KARTU KALKULATOR
+   ========================================================================== */
+.calc-result-box {
+  margin-top: 1.25rem;
+  padding: 1rem 1.25rem;
+  background-color: #E6F4F1;
+  border: 1.5px solid #99CEC7;
+  border-radius: 0.875rem;
+  font-size: 0.8rem;
+  color: #1E293B;
+  line-height: 1.5;
+  display: none; /* Tersembunyi sebelum tombol Hitung diklik */
+}
+
+.calc-result-box.active {
+  display: block; /* Muncul sebagai kotak berbingkai saat dihitung */
+}
+
+.calc-result-highlight {
+  display: block;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #0E5B54;
+  margin-top: 0.35rem;
+}
+
+/* ==========================================================================
+   8. HALAMAN PROGRES SAYA
+   ========================================================================== */
+.progress-header-title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #0F172A;
+  margin-bottom: 0.25rem;
+}
+
+.progress-header-subtitle {
+  font-size: 0.875rem;
+  color: #475569;
+  margin-bottom: 2rem;
+}
+
+.progress-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.progress-metric-card {
+  background-color: #268980;
+  color: #ffffff;
+  padding: 1.25rem 1.5rem;
+  border-radius: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  box-shadow: 0 4px 10px rgba(38, 137, 128, 0.15);
+}
+
+.progress-metric-label {
+  font-size: 0.7rem;
+  color: #D2EBE6;
+  font-weight: 500;
+}
+
+.progress-metric-value {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.progress-levels-card {
+  background-color: #ffffff;
+  border-radius: 1.25rem;
+  padding: 1.75rem;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.progress-level-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.progress-level-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #2D6A62;
+}
+
+.progress-line-track {
+  width: 100%;
+  height: 4px;
+  background-color: #E2E8F0;
+  border-radius: 9999px;
+  position: relative;
+}
+
+.progress-line-fill {
+  height: 100%;
+  background-color: #A855F7;
+  border-radius: 9999px;
+}
+
+.progress-line-dot {
+  width: 8px;
+  height: 8px;
+  background-color: #A855F7;
+  border-radius: 50%;
+  position: absolute;
+  top: -2px;
+  left: 0;
+}
+
+.activity-card {
+  background-color: #ffffff;
+  border-radius: 1.25rem;
+  padding: 1.5rem;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.activity-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 0.85rem;
+  border-bottom: 1px solid #F1F5F9;
+}
+
+.activity-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.activity-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.activity-icon {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.activity-title {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #0F172A;
+}
+
+.activity-time {
+  font-size: 0.725rem;
+  color: #64748B;
+}
+
+.activity-xp {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #64748B;
+}
+
+/* ==========================================================================
+   9. HALAMAN ACHIEVEMENT
+   ========================================================================== */
+.achievement-header-title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #0E5B54;
+  margin-bottom: 0.25rem;
+}
+
+.achievement-header-subtitle {
+  font-size: 0.875rem;
+  color: #475569;
+  margin-bottom: 2rem;
+}
+
+.achievement-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.achievement-card {
+  background-color: #ffffff;
+  border-radius: 1.25rem;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  min-height: 120px;
+}
+
+.achievement-icon {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.achievement-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.achievement-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #146E65;
+  margin-bottom: 0.25rem;
+}
+
+.achievement-desc {
+  font-size: 0.775rem;
+  color: #64748B;
+  line-height: 1.4;
+}
+
+.achievement-date {
+  font-size: 0.725rem;
+  color: #94A3B8;
+  margin-top: 0.5rem;
+}
+
+.badge-locked-sm {
+  background-color: #E2E8F0;
+  color: #64748B;
+  font-size: 0.675rem;
+  font-weight: 500;
+  padding: 0.2rem 0.6rem;
+  border-radius: 0.5rem;
+  align-self: flex-start;
+  margin-top: 0.5rem;
+}
+
+/* ==========================================================================
+   10. HALAMAN PROFIL
+   ========================================================================== */
+.profile-header-title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #0E5B54;
+  margin-bottom: 0.25rem;
+}
+
+.profile-header-subtitle {
+  font-size: 0.875rem;
+  color: #475569;
+  margin-bottom: 2rem;
+}
+
+.profile-user-card {
+  background-color: #ffffff;
+  border-radius: 1.25rem;
+  padding: 1.5rem 2rem;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.profile-avatar-lg {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background-color: #E9D5FF;
+  color: #6B21A8;
+  font-weight: 800;
+  font-size: 1.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.profile-user-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.profile-user-name {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #0E5B54;
+}
+
+.profile-user-email {
+  font-size: 0.8rem;
+  color: #64748B;
+  margin-bottom: 0.35rem;
+}
+
+.profile-badges-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.badge-pill-yellow {
+  background-color: #FEF08A;
+  color: #854D0E;
+  font-size: 0.65rem;
+  font-weight: 600;
+  padding: 0.2rem 0.6rem;
+  border-radius: 9999px;
+}
+
+.badge-pill-purple {
+  background-color: #E9D5FF;
+  color: #6B21A8;
+  font-size: 0.65rem;
+  font-weight: 600;
+  padding: 0.2rem 0.6rem;
+  border-radius: 9999px;
+}
+
+.profile-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.profile-stat-card {
+  background-color: #8AC6BD;
+  color: #0E5B54;
+  padding: 1.25rem 1.5rem;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.profile-stat-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #146E65;
+}
+
+.profile-stat-value {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #0E5B54;
+}
+
+.profile-download-card {
+  background-color: #ffffff;
+  border-radius: 1.25rem;
+  padding: 2.25rem;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.25rem;
+}
+
+.profile-download-title {
+  font-size: 1.125rem;
+  font-weight: 800;
+  color: #0E5B54;
+}
+
+.btn-playstore {
+  background-color: #146E65;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.875rem;
+  padding: 0.75rem 1.75rem;
+  border-radius: 0.75rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-playstore:hover {
+  background-color: #0E5B54;
+}
+
+/* ==========================================================================
+   11. HALAMAN PENGATURAN, MODAL KELUAR & DARK MODE GLOBAL
+   ========================================================================== */
+.settings-header-title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #0E5B54;
+  margin-bottom: 0.25rem;
+}
+
+.settings-header-subtitle {
+  font-size: 0.875rem;
+  color: #475569;
+  margin-bottom: 2rem;
+}
+
+.settings-card {
+  background-color: #ffffff;
+  border-radius: 1.25rem;
+  padding: 1.75rem 2rem;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+  margin-bottom: 1.5rem;
+}
+
+.settings-card-title {
+  font-size: 1.125rem;
+  font-weight: 800;
+  color: #0E5B54;
+  margin-bottom: 1.25rem;
+}
+
+.settings-form-group {
+  margin-bottom: 1.25rem;
+}
+
+.settings-label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #146E65;
+  margin-bottom: 0.4rem;
+}
+
+.settings-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  background-color: #EBEBEB;
+  border: 1px solid #E2E8F0;
+  font-size: 0.875rem;
+  color: #334155;
+  outline: none;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.settings-input:focus {
+  background-color: #ffffff;
+  border-color: #146E65;
+}
+
+.settings-input:disabled {
+  background-color: #E2E8F0;
+  color: #94A3B8;
+  cursor: not-allowed;
+}
+
+.btn-save-settings {
+  background-color: #146E65;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 0.75rem 1.75rem;
+  border-radius: 9999px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-save-settings:hover {
+  background-color: #0E5B54;
+}
+
+/* Toggle Switch Mode Gelap */
+.settings-toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.settings-toggle-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #0F172A;
+  margin-bottom: 0.2rem;
+}
+
+.settings-toggle-desc {
+  font-size: 0.8rem;
+  color: #64748B;
+}
+
+.switch-toggle {
+  position: relative;
+  display: inline-block;
+  width: 56px;
+  height: 30px;
+  flex-shrink: 0;
+}
+
+.switch-toggle input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.switch-slider {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;
+  background-color: #CBD5E1;
+  transition: 0.3s;
+  border-radius: 9999px;
+}
+
+.switch-slider::before {
+  position: absolute;
+  content: "";
+  height: 22px;
+  width: 22px;
+  left: 4px;
+  bottom: 4px;
+  background-color: #ffffff;
+  transition: 0.3s;
+  border-radius: 50%;
+}
+
+.switch-toggle input:checked + .switch-slider {
+  background-color: #146E65;
+}
+
+.switch-toggle input:checked + .switch-slider::before {
+  transform: translateX(26px);
+}
+
+.btn-logout-outline {
+  background-color: #ffffff;
+  color: #0F172A;
+  border: 1.5px solid #94A3B8;
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 0.65rem 2rem;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.btn-logout-outline:hover {
+  background-color: #FEF2F2;
+  border-color: #EF4444;
+  color: #DC2626;
+}
+
+/* Modal Konfirmasi Keluar (Sesuai Frame 26.png) */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.45);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+  padding: 1rem;
+}
+
+.modal-overlay.show {
+  display: flex;
+}
+
+.modal-box {
+  background-color: #ffffff;
+  border-radius: 1.5rem;
+  padding: 2.25rem 2.5rem;
+  max-width: 440px;
+  width: 100%;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15);
+}
+
+.modal-warning-icon {
+  width: 52px;
+  height: 52px;
+  background-color: #FEE2E2;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+}
+
+.modal-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #0F172A;
+  margin-bottom: 0.5rem;
+}
+
+.modal-desc {
+  font-size: 0.85rem;
+  color: #335C56;
+  line-height: 1.5;
+  margin-bottom: 1.75rem;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+}
+
+.btn-modal-exit {
+  background-color: #ffffff;
+  color: #146E65;
+  border: 1.5px solid #146E65;
+  font-weight: 700;
+  font-size: 0.875rem;
+  padding: 0.65rem 2rem;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-modal-exit:hover {
+  background-color: #F0FDF9;
+}
+
+.btn-modal-cancel {
+  background-color: #146E65;
+  color: #ffffff;
+  border: none;
+  font-weight: 700;
+  font-size: 0.875rem;
+  padding: 0.65rem 2rem;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-modal-cancel:hover {
+  background-color: #0E5B54;
+}
+
+/* ==========================================================================
+   GLOBAL DARK MODE OVERRIDES (AKTIF SAAT SWITCH MENYALA)
+   ========================================================================== */
+body.dark-mode,
+body.dark-mode.dashboard-body {
+  background-color: #0F172A;
+  color: #F1F5F9;
+}
+
+body.dark-mode .settings-card,
+body.dark-mode .calc-card,
+body.dark-mode .progress-levels-card,
+body.dark-mode .activity-card,
+body.dark-mode .achievement-card,
+body.dark-mode .profile-user-card,
+body.dark-mode .profile-download-card,
+body.dark-mode .dashboard-feature-card,
+body.dark-mode .progress-widget-card,
+body.dark-mode .dashboard-large-card,
+body.dark-mode .detail-card,
+body.dark-mode .learn-card-locked,
+body.dark-mode .level-item-locked,
+body.dark-mode .modal-box {
+  background-color: #1E293B;
+  border-color: #334155;
+  color: #F1F5F9;
+}
+
+body.dark-mode .settings-header-title,
+body.dark-mode .calc-header-title,
+body.dark-mode .progress-header-title,
+body.dark-mode .achievement-header-title,
+body.dark-mode .profile-header-title,
+body.dark-mode .learn-header-title,
+body.dark-mode .dashboard-section-title,
+body.dark-mode .settings-card-title,
+body.dark-mode .settings-toggle-title,
+body.dark-mode .calc-card-title,
+body.dark-mode .activity-title,
+body.dark-mode .profile-user-name,
+body.dark-mode .profile-download-title,
+body.dark-mode .detail-title,
+body.dark-mode .modal-title,
+body.dark-mode .dashboard-card-title {
+  color: #F8FAFC;
+}
+
+body.dark-mode .settings-header-subtitle,
+body.dark-mode .settings-toggle-desc,
+body.dark-mode .calc-header-subtitle,
+body.dark-mode .calc-card-desc,
+body.dark-mode .progress-header-subtitle,
+body.dark-mode .achievement-header-subtitle,
+body.dark-mode .achievement-desc,
+body.dark-mode .profile-header-subtitle,
+body.dark-mode .profile-user-email,
+body.dark-mode .learn-header-subtitle,
+body.dark-mode .detail-paragraph,
+body.dark-mode .modal-desc,
+body.dark-mode .dashboard-card-desc {
+  color: #94A3B8;
+}
+
+body.dark-mode .settings-input,
+body.dark-mode .calc-input {
+  background-color: #0F172A;
+  border-color: #334155;
+  color: #F8FAFC;
+}
+
+body.dark-mode .settings-input:disabled {
+  background-color: #090D16;
+  color: #64748B;
+}
+
+body.dark-mode .btn-logout-outline {
+  background-color: #1E293B;
+  color: #F8FAFC;
+  border-color: #475569;
+}
+
+/* ==========================================================================
+   12. HALAMAN BANTUAN (FAQ ACCORDION)
+   ========================================================================== */
+.help-header-title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #0E5B54;
+  margin-bottom: 0.25rem;
+}
+
+.help-header-subtitle {
+  font-size: 0.875rem;
+  color: #475569;
+  margin-bottom: 2rem;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.125rem;
+}
+
+.faq-item {
+  background-color: #ffffff;
+  border-radius: 1.75rem;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+  transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+.faq-question-btn {
+  width: 100%;
+  background: transparent;
+  border: none;
+  padding: 1.25rem 1.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: left;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #0F172A;
+  cursor: pointer;
+}
+
+.faq-arrow {
+  width: 18px;
+  height: 18px;
+  color: #64748B;
+  transition: transform 0.25s ease;
+  flex-shrink: 0;
+}
+
+.faq-item.active .faq-arrow {
+  transform: rotate(180deg);
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  padding: 0 1.75rem;
+  font-size: 0.875rem;
+  color: #475569;
+  line-height: 1.6;
+  transition: max-height 0.3s ease, padding 0.3s ease;
+}
+
+.faq-item.active .faq-answer {
+  max-height: 250px;
+  padding: 0 1.75rem 1.35rem 1.75rem;
+}
+
+/* Dark Mode Overrides untuk Halaman Bantuan */
+body.dark-mode .help-header-title {
+  color: #F8FAFC;
+}
+
+body.dark-mode .help-header-subtitle,
+body.dark-mode .faq-answer {
+  color: #94A3B8;
+}
+
+body.dark-mode .faq-item {
+  background-color: #1E293B;
+  border-color: #334155;
+}
+
+body.dark-mode .faq-question-btn {
+  color: #F8FAFC;
+}
+
+body.dark-mode .faq-arrow {
+  color: #94A3B8;
+}
+
+/* ==========================================================================
+   13. HALAMAN LATIHAN LEVEL 1 (Kuis Kebutuhan & Keinginan)
+   ========================================================================== */
+.quiz-container-card {
+  background-color: #1A7A71;
+  border-radius: 1.5rem;
+  padding: 2.25rem 2.5rem;
+  color: #ffffff;
+  box-shadow: 0 10px 25px rgba(20, 110, 101, 0.15);
+}
+
+.quiz-title {
+  font-size: 1.65rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 0.35rem;
+}
+
+.quiz-subtitle {
+  font-size: 0.9rem;
+  color: #D2EBE6;
+  margin-bottom: 1.75rem;
+}
+
+.quiz-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  margin-bottom: 2rem;
+}
+
+.quiz-item-row {
+  background-color: #ffffff;
+  border-radius: 0.85rem;
+  padding: 0.85rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.quiz-item-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.quiz-item-icon {
+  width: 34px;
+  height: 34px;
+  background-color: #EDE9FE;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.quiz-item-text {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #1E293B;
+}
+
+.quiz-options {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-shrink: 0;
+}
+
+.btn-quiz-opt {
+  background-color: #ffffff;
+  color: #146E65;
+  border: 1.5px solid #146E65;
+  font-size: 0.775rem;
+  font-weight: 700;
+  padding: 0.45rem 1.25rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-quiz-opt:hover {
+  background-color: #F0FDF9;
+}
+
+/* Status saat tombol dipilih sebelum diperiksa */
+.btn-quiz-opt.selected {
+  background-color: #146E65;
+  color: #ffffff;
+}
+
+/* Status setelah klik "Periksa Jawaban": BENAR (Hijau) */
+.btn-quiz-opt.correct {
+  background-color: #16A34A !important;
+  border-color: #16A34A !important;
+  color: #ffffff !important;
+}
+
+/* Status setelah klik "Periksa Jawaban": SALAH (Merah) */
+.btn-quiz-opt.wrong {
+  background-color: #DC2626 !important;
+  border-color: #DC2626 !important;
+  color: #ffffff !important;
+}
+
+.quiz-footer-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btn-quiz-check {
+  background-color: #ffffff;
+  color: #0E5B54;
+  font-size: 0.875rem;
+  font-weight: 800;
+  padding: 0.85rem 3.5rem;
+  border-radius: 9999px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.15s;
+}
+
+.btn-quiz-check:hover {
+  background-color: #F8FAFC;
+  transform: translateY(-1px);
+}
+
+.btn-quiz-back {
+  background-color: transparent;
+  color: #ffffff;
+  border: 1.5px solid #ffffff;
+  font-size: 0.875rem;
+  font-weight: 700;
+  padding: 0.8rem 2.25rem;
+  border-radius: 9999px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-quiz-back:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+/* Dark mode support untuk latihan */
+body.dark-mode .quiz-item-row {
+  background-color: #1E293B;
+}
+
+body.dark-mode .quiz-item-text {
+  color: #F8FAFC;
+}
+
+/* ==========================================================================
+   TOMBOL AKSI HALAMAN DETAIL MATERI (LEVEL 1)
+   ========================================================================== */
+.detail-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+
+.btn-detail-primary {
+  width: 100%;
+  background-color: #146E65;
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  padding: 0.95rem 1.5rem;
+  border-radius: 9999px;
+  border: none;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.15s;
+}
+
+.btn-detail-primary:hover {
+  background-color: #0E5B54;
+}
+
+.btn-detail-secondary {
+  width: 100%;
+  background-color: #ffffff;
+  color: #0F172A;
+  font-size: 0.9rem;
+  font-weight: 700;
+  padding: 0.95rem 1.5rem;
+  border-radius: 9999px;
+  border: 1.5px solid #CBD5E1;
+  text-align: center;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.btn-detail-secondary:hover {
+  background-color: #F8FAFC;
+  border-color: #146E65;
+  color: #146E65;
+}
+
+/* Dark mode support untuk tombol secondary */
+body.dark-mode .btn-detail-secondary {
+  background-color: #1E293B;
+  color: #F8FAFC;
+  border-color: #475569;
+}
+
+/* ==========================================================================
+   14. HALAMAN LATIHAN LEVEL 2 (PILIHAN GANDA A, B, C)
+   ========================================================================== */
+.mc-quiz-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.mc-option-btn {
+  width: 100%;
+  background-color: #ffffff;
+  border: 2px solid transparent;
+  border-radius: 0.85rem;
+  padding: 0.85rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  text-align: left;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.15s, border-color 0.2s, background-color 0.2s;
+}
+
+.mc-option-btn:hover {
+  transform: translateY(-1px);
+  background-color: #F8FAFC;
+}
+
+.mc-badge {
+  width: 34px;
+  height: 34px;
+  background-color: #146E65;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 800;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.mc-text {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #1E293B;
+}
+
+/* Jawaban Benar (Hijau) */
+.mc-option-btn.correct {
+  background-color: #16A34A !important;
+  border-color: #15803D !important;
+}
+
+.mc-option-btn.correct .mc-badge {
+  background-color: #ffffff;
+  color: #16A34A;
+}
+
+.mc-option-btn.correct .mc-text {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+/* Jawaban Salah (Merah) */
+.mc-option-btn.wrong {
+  background-color: #DC2626 !important;
+  border-color: #B91C1C !important;
+}
+
+.mc-option-btn.wrong .mc-badge {
+  background-color: #ffffff;
+  color: #DC2626;
+}
+
+.mc-option-btn.wrong .mc-text {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.btn-mc-back {
+  display: inline-block;
+  background-color: #ffffff;
+  color: #0F172A;
+  font-size: 0.875rem;
+  font-weight: 800;
+  padding: 0.75rem 2.75rem;
+  border-radius: 9999px;
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: background-color 0.2s, transform 0.15s;
+}
+
+.btn-mc-back:hover {
+  background-color: #F8FAFC;
+  transform: translateY(-1px);
+}
+
+/* ==========================================================================
+   15. HALAMAN LATIHAN LEVEL 3 (SIMULASI ALOKASI UANG RP600.000)
+   ========================================================================== */
+.alloc-sub-note {
+  font-size: 0.75rem;
+  color: #B6DDD7;
+  margin-top: -1.25rem;
+  margin-bottom: 1.75rem;
+}
+
+.alloc-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem 2rem;
+  margin-bottom: 1.25rem;
+}
+
+.alloc-field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.alloc-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.alloc-input {
+  width: 100%;
+  background-color: #ffffff;
+  color: #0F172A;
+  border: 2px solid transparent;
+  border-radius: 0.75rem;
+  padding: 0.75rem 1.15rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.alloc-input::placeholder {
+  color: #94A3B8;
+  font-weight: 400;
+}
+
+.alloc-input:focus {
+  border-color: #0E5B54;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.2);
+}
+
+.alloc-summary-text {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #E2F1EF;
+  margin-bottom: 1.5rem;
+}
+
+/* Feedback status alokasi */
+.alloc-feedback-box {
+  display: none;
+  padding: 0.85rem 1.25rem;
+  border-radius: 0.75rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.alloc-feedback-box.success {
+  display: block;
+  background-color: #DCFCE7;
+  color: #15803D;
+  border: 1.5px solid #22C55E;
+}
+
+.alloc-feedback-box.error {
+  display: block;
+  background-color: #FEE2E2;
+  color: #B91C1C;
+  border: 1.5px solid #EF4444;
+}
+
+.alloc-actions-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btn-alloc-check {
+  background-color: #ffffff;
+  color: #0E5B54;
+  font-size: 0.875rem;
+  font-weight: 800;
+  padding: 0.8rem 2.75rem;
+  border-radius: 9999px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: background-color 0.2s, transform 0.15s;
+}
+
+.btn-alloc-check:hover {
+  background-color: #F8FAFC;
+  transform: translateY(-1px);
+}
+
+/* ==========================================================================
+   16. POP-UP / KARTU ACHIEVEMENT "MATERI SELESAI!" (LEVEL 1)
+   ========================================================================== */
+.achievement-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.45);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 1.5rem;
+}
+
+.achievement-modal-overlay.show {
+  display: flex;
+}
+
+.achievement-modal-card {
+  background-color: #ffffff;
+  border-radius: 1.25rem;
+  padding: 2rem 2.25rem;
+  max-width: 460px;
+  width: 100%;
+  box-shadow: 0 20px 35px rgba(0, 0, 0, 0.16);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  animation: popInScale 0.25s ease-out;
+}
+
+@keyframes popInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.achievement-confetti-icon {
+  font-size: 3.25rem;
+  line-height: 1;
+  margin-bottom: 1rem;
+}
+
+.achievement-modal-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #0F172A;
+  margin-bottom: 0.45rem;
+}
+
+.achievement-modal-desc {
+  font-size: 0.875rem;
+  color: #2E5B55;
+  line-height: 1.55;
+  margin-bottom: 1.75rem;
+}
+
+.achievement-modal-footer {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.btn-achievement-next {
+  background-color: #1A6860;
+  color: #ffffff;
+  font-size: 0.875rem;
+  font-weight: 700;
+  padding: 0.7rem 2rem;
+  border-radius: 9999px;
+  border: none;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.15s;
+}
+
+.btn-achievement-next:hover {
+  background-color: #0E5B54;
+  transform: translateY(-1px);
+}
+
+/* Dark mode support */
+body.dark-mode .achievement-modal-card {
+  background-color: #1E293B;
+}
+
+body.dark-mode .achievement-modal-title {
+  color: #F8FAFC;
+}
+
+body.dark-mode .achievement-modal-desc {
+  color: #CBD5E1;
+}
+

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengaturan - CERMAT</title>
+    <link rel="stylesheet" href="dist/output.css">
+    <link rel="stylesheet" href="src/mobile_fix.css?v=20">
+</head>
+<body class="dashboard-body">
+
+    <!-- Sidebar Kiri -->
+    <aside class="sidebar">
+        <div class="sidebar-top">
+            <div class="sidebar-logo">
+                <img src="assets/image/logo.png" alt="Logo CERMAT" class="sidebar-logo-img">
+                <span class="sidebar-logo-text">CERMAT</span>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="beranda.html" class="sidebar-item">Beranda</a>
+                <a href="belajar.html" class="sidebar-item">Belajar</a>
+                <a href="kalkulator.html" class="sidebar-item">Kalkulator Keuangan</a>
+                <a href="progress.html" class="sidebar-item">Progres Saya</a>
+                <a href="achievement.html" class="sidebar-item">Achievement</a>
+                <a href="profil.html" class="sidebar-item">Profil</a>
+            </nav>
+        </div>
+
+        <div class="sidebar-bottom">
+            <nav class="sidebar-nav">
+                <a href="pengaturan.html" class="sidebar-item-active">Pengaturan</a>
+                <a href="bantuan.html" class="sidebar-item">Bantuan</a>
+            </nav>
+
+            <div class="user-pill">
+                <div class="user-pill-info">
+                    <div class="user-avatar">A</div>
+                    <div>
+                        <p class="user-name" id="sidebar-user-name">Kiki</p>
+                        <p class="user-level">Level 1</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Konten Utama Pengaturan -->
+    <main class="dashboard-main">
+        <div>
+            <h1 class="settings-header-title">Pengaturan</h1>
+            <p class="settings-header-subtitle">Pantau seluruh perkembangan belajarmu di CERMAT.</p>
+
+            <!-- Card 1: Profil (Hanya Nama) -->
+            <div class="settings-card">
+                <h2 class="settings-card-title">Profil</h2>
+                <form id="form-ubah-profil">
+                    <div class="settings-form-group">
+                        <label class="settings-label" for="input-nama">Nama</label>
+                        <input type="text" id="input-nama" value="Kiki" class="settings-input" required>
+                    </div>
+
+                    <button type="submit" class="btn-save-settings">Simpan Perubahan</button>
+                </form>
+            </div>
+
+            <!-- Card 2: Tampilan (Mode Gelap) -->
+            <div class="settings-card">
+                <h2 class="settings-card-title">Tampilan</h2>
+                <div class="settings-toggle-row">
+                    <div>
+                        <h3 class="settings-toggle-title">Mode Gelap</h3>
+                        <p class="settings-toggle-desc">Ubah tampilan website menjadi gelap</p>
+                    </div>
+
+                    <label class="switch-toggle">
+                        <input type="checkbox" id="toggle-dark-mode">
+                        <span class="switch-slider"></span>
+                    </label>
+                </div>
+            </div>
+
+            <!-- Card 3: Akun -->
+            <div class="settings-card">
+                <h2 class="settings-card-title">Akun</h2>
+                <button type="button" id="btn-buka-modal-keluar" class="btn-logout-outline">Keluar dari Akun</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Pop-up Modal Konfirmasi Keluar -->
+    <div id="modal-keluar" class="modal-overlay">
+        <div class="modal-box">
+            <div class="modal-warning-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#EF4444" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+                    <line x1="12" y1="9" x2="12" y2="13"></line>
+                    <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                </svg>
+            </div>
+
+            <h3 class="modal-title">Keluar dari Akun?</h3>
+            <p class="modal-desc">
+                Kamu akan keluar dari sesi CERMAT di perangkat ini. Progres belajarmu tetap tersimpan.
+            </p>
+
+            <div class="modal-actions">
+                <button type="button" id="btn-konfirmasi-keluar" class="btn-modal-exit">Keluar</button>
+                <button type="button" id="btn-batal-keluar" class="btn-modal-cancel">Batal</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/pengaturan.js"></script>
+</body>
+</html>

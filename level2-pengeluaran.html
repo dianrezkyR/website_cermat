@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level 2: Mengatur Pengeluaran - CERMAT</title>
+    <link rel="stylesheet" href="dist/output.css">
+    <link rel="stylesheet" href="src/mobile_fix.css?v=20">
+</head>
+<body class="dashboard-body">
+
+    <!-- Sidebar Kiri -->
+    <aside class="sidebar">
+        <div class="sidebar-top">
+            <div class="sidebar-logo">
+                <img src="assets/image/logo.png" alt="Logo CERMAT" class="sidebar-logo-img">
+                <span class="sidebar-logo-text">CERMAT</span>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="beranda.html" class="sidebar-item">Beranda</a>
+                <a href="belajar.html" class="sidebar-item-active">Belajar</a>
+                <a href="kalkulator.html" class="sidebar-item">Kalkulator Keuangan</a>
+                <a href="progress.html" class="sidebar-item">Progres Saya</a>
+                <a href="achievement.html" class="sidebar-item">Achievement</a>
+                <a href="profil.html" class="sidebar-item">Profil</a>
+            </nav>
+        </div>
+        <div class="sidebar-bottom">
+            <nav class="sidebar-nav">
+                <a href="pengaturan.html" class="sidebar-item">Pengaturan</a>
+                <a href="bantuan.html" class="sidebar-item">Bantuan</a>
+            </nav>
+            <div class="user-pill">
+                <div class="user-pill-info">
+                    <div class="user-avatar">A</div>
+                    <div>
+                        <p class="user-name" id="sidebar-user-name">Kiki</p>
+                        <p class="user-level">Level 1</p>
+                    </div>
+                </div>
+                <a href="index.html" title="Keluar" class="btn-logout"></a>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Konten Utama -->
+    <main class="dashboard-main">
+        <div class="breadcrumb-nav">
+            <a href="belajar.html" class="breadcrumb-link">Belajar</a> &gt;
+            <a href="belajar.html" class="breadcrumb-link">Level 2</a> &gt;
+            <span class="breadcrumb-current">Mengatur Pengeluaran</span>
+        </div>
+
+        <div class="detail-card">
+            <img src="assets/image/level 2.png" alt="Mengatur Pengeluaran" class="detail-banner">
+
+            <h1 class="detail-title">Mengatur Pengeluaran</h1>
+            <p class="detail-subtitle">Membuat uang bertahan lebih lama</p>
+
+            <p class="detail-paragraph">
+                Mengatur pengeluaran berarti membuat rencana ke mana uangmu akan digunakan sebelum uang itu benar-benar dibelanjakan. Dengan mengelompokkan pengeluaran ke dalam beberapa pos (misalnya makan, transportasi, dan tabungan), kamu bisa memastikan setiap kebutuhan penting terpenuhi.
+            </p>
+
+            <h3 class="detail-section-heading">Contoh Kehidupan Sehari-hari</h3>
+            <div class="detail-callout-box">
+                Vino membagi uang bulanannya Rp900.000 menjadi tiga pos: Rp500.000 untuk makan, Rp200.000 untuk transportasi, dan Rp200.000 untuk ditabung.
+            </div>
+
+            <h3 class="detail-section-heading">Yang Perlu Kamu Ingat</h3>
+            <ul class="detail-checklist">
+                <li>Bagi pengeluaran ke dalam pos-pos yang jelas</li>
+                <li>Sisakan ruang untuk hal tak terduga</li>
+                <li>Evaluasi pengaturan pengeluaran secara berkala</li>
+            </ul>
+
+            <h3 class="detail-section-heading">Contoh Kasus</h3>
+            <div class="detail-callout-box">
+                Karena tidak mengatur pengeluaran, Wawan menghabiskan sebagian besar uang bulanannya di minggu pertama dan kesulitan di minggu-minggu berikutnya.
+            </div>
+
+            <div class="detail-actions">
+                <button type="button" onclick="selesaikanMateri(7, 'level2-prioritas.html')" class="btn-detail-primary">
+                    Masteri sudah diselesaikan
+                </button>
+                <a href="belajar.html" class="btn-detail-secondary">Kembali Ke Belajar</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/pengaturan.js"></script>
+    <script src="js/belajar.js"></script>
+</body>
+</html>

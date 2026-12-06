@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Keuangan - CERMAT</title>
+    <link rel="stylesheet" href="dist/output.css" />
+    <link rel="stylesheet" href="src/mobile_fix.css?v=20">
+  </head>
+  <body class="dashboard-body">
+    <!-- Sidebar Kiri -->
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <div class="sidebar-logo">
+          <img
+            src="assets/image/logo.png"
+            alt="Logo CERMAT"
+            class="sidebar-logo-img"
+          />
+          <span class="sidebar-logo-text">CERMAT</span>
+        </div>
+
+        <nav class="sidebar-nav">
+          <a href="beranda.html" class="sidebar-item">Beranda</a>
+          <a href="belajar.html" class="sidebar-item">Belajar</a>
+          <a href="kalkulator.html" class="sidebar-item-active"
+            >Kalkulator Keuangan</a
+          >
+          <a href="progress.html" class="sidebar-item">Progres Saya</a>
+          <a href="achievement.html" class="sidebar-item">Achievement</a>
+          <a href="profil.html" class="sidebar-item">Profil</a>
+          
+        </nav>
+      </div>
+
+      <div class="sidebar-bottom">
+        <nav class="sidebar-nav">
+          <a href="pengaturan.html" class="sidebar-item">Pengaturan</a>
+          <a href="bantuan.html" class="sidebar-item">Bantuan</a>
+        </nav>
+
+        <div class="user-pill">
+          <div class="user-pill-info">
+            <div class="user-avatar">A</div>
+            <div>
+              <p class="user-name">Kiki</p>
+              <p class="user-level">Level 1</p>
+            </div>
+          </div>
+          <a href="index.html" title="Keluar" class="btn-logout"></a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Konten Utama Kalkulator Keuangan -->
+    <main class="dashboard-main">
+      <div>
+        <h1 class="calc-header-title">Kalkulator Keuangan</h1>
+        <p class="calc-header-subtitle">
+          Gunakan alat bantu berikut untuk memahami perencanaan keuanganmu.
+        </p>
+
+        <div class="calc-grid">
+                <!-- Card 1: Kalkulator Tabungan -->
+                <div class="calc-card">
+                    <h3 class="calc-card-title">Kalkulator Tabungan</h3>
+                    <p class="calc-card-desc">Hitung berapa yang perlu kamu tabung setiap bulan untuk mencapai target.</p>
+
+                    <form id="form-tabungan" class="calc-form">
+                        <div class="calc-form-group">
+                            <label class="calc-label">Target Tabungan (Rp)</label>
+                            <input type="number" id="tab-target" placeholder="cth : 3000000" class="calc-input" required>
+                        </div>
+
+                        <div class="calc-form-group">
+                            <label class="calc-label">Tabungan Saat Ini (Rp)</label>
+                            <input type="number" id="tab-saat-ini" placeholder="cth : 500000" class="calc-input" required>
+                        </div>
+
+                        <div class="calc-form-group">
+                            <label class="calc-label">Waktu Target (bulan)</label>
+                            <input type="number" id="tab-waktu" placeholder="cth : 5" class="calc-input" required>
+                        </div>
+
+                        <button type="submit" class="btn-calc">Hitung</button>
+                    </form>
+
+                    <!-- Kolom Hasil Kalkulator 1 -->
+                    <div id="hasil-tabungan" class="calc-result-box"></div>
+                </div>
+
+                <!-- Card 2: Kalkulator Persentase Pengeluaran -->
+                <div class="calc-card">
+                    <h3 class="calc-card-title">Kalkulator Persentase Pengeluaran</h3>
+                    <p class="calc-card-desc">Ketahui berapa persen pemasukanmu yang terpakai untuk pengeluaran.</p>
+
+                    <form id="form-pengeluaran" class="calc-form">
+                        <div class="calc-form-group">
+                            <label class="calc-label">Total Pemasukan (Rp)</label>
+                            <input type="number" id="peng-pemasukan" placeholder="cth : 3000000" class="calc-input" required>
+                        </div>
+
+                        <div class="calc-form-group">
+                            <label class="calc-label">Total Pengeluaran (Rp)</label>
+                            <input type="number" id="peng-pengeluaran" placeholder="cth : 1500000" class="calc-input" required>
+                        </div>
+
+                        <button type="submit" class="btn-calc">Hitung</button>
+                    </form>
+
+                    <!-- Kolom Hasil Kalkulator 2 -->
+                    <div id="hasil-pengeluaran" class="calc-result-box"></div>
+                </div>
+
+                <!-- Card 3: Kalkulator Target -->
+                <div class="calc-card">
+                    <h3 class="calc-card-title">Kalkulator Target</h3>
+                    <p class="calc-card-desc">Pantau progres dan kebutuhan bulanan menuju targetmu.</p>
+
+                    <form id="form-target" class="calc-form">
+                        <div class="calc-form-group">
+                            <label class="calc-label">Target Nominal (Rp)</label>
+                            <input type="number" id="trg-nominal" placeholder="cth : 3000000" class="calc-input" required>
+                        </div>
+
+                        <div class="calc-form-group">
+                            <label class="calc-label">Nominal yang Sudah Dimiliki (Rp)</label>
+                            <input type="number" id="trg-dimiliki" placeholder="cth : 500000" class="calc-input" required>
+                        </div>
+
+                        <div class="calc-form-group">
+                            <label class="calc-label">Target Waktu (bulan)</label>
+                            <input type="number" id="trg-waktu" placeholder="cth : 5" class="calc-input" required>
+                        </div>
+
+                        <button type="submit" class="btn-calc">Hitung</button>
+                    </form>
+
+                    <!-- Kolom Hasil Kalkulator 3 -->
+                    <div id="hasil-target" class="calc-result-box"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Panggil Script Kalkulator -->
+    <script src="js/kalkulator.js"></script>
+
+    <script src="js/pengaturan.js"></script>
+  </body>
+</html>

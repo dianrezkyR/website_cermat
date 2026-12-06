@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level 3: Menabung - CERMAT</title>
+    <link rel="stylesheet" href="dist/output.css">
+    <link rel="stylesheet" href="src/mobile_fix.css?v=20">
+</head>
+<body class="dashboard-body">
+
+    <!-- Sidebar Kiri -->
+    <aside class="sidebar">
+        <div class="sidebar-top">
+            <div class="sidebar-logo">
+                <img src="assets/images/logo.png" alt="Logo CERMAT" class="sidebar-logo-img">
+                <span class="sidebar-logo-text">CERMAT</span>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="beranda.html" class="sidebar-item">Beranda</a>
+                <a href="belajar.html" class="sidebar-item-active">Belajar</a>
+                <a href="kalkulator.html" class="sidebar-item">Kalkulator Keuangan</a>
+                <a href="progress.html" class="sidebar-item">Progres Saya</a>
+                <a href="achievement.html" class="sidebar-item">Achievement</a>
+                <a href="profil.html" class="sidebar-item">Profil</a>
+            </nav>
+        </div>
+        <div class="sidebar-bottom">
+            <nav class="sidebar-nav">
+                <a href="pengaturan.html" class="sidebar-item">Pengaturan</a>
+                <a href="bantuan.html" class="sidebar-item">Bantuan</a>
+            </nav>
+            <div class="user-pill">
+                <div class="user-pill-info">
+                    <div class="user-avatar">A</div>
+                    <div>
+                        <p class="user-name" id="sidebar-user-name">Kiki</p>
+                        <p class="user-level">Level 1</p>
+                    </div>
+                </div>
+                <a href="index.html" title="Keluar" class="btn-logout"></a>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Konten Utama -->
+    <main class="dashboard-main">
+        <div class="breadcrumb-nav">
+            <a href="belajar.html" class="breadcrumb-link">Belajar</a> &gt;
+            <a href="belajar.html" class="breadcrumb-link">Level 3</a> &gt;
+            <span class="breadcrumb-current">Menabung</span>
+        </div>
+
+        <div class="detail-card">
+            <img src="assets/image/level 3.png" alt="Menabung" class="detail-banner">
+
+            <h1 class="detail-title">Menabung</h1>
+            <p class="detail-subtitle">Menyisihkan untuk masa depan</p>
+
+            <p class="detail-paragraph">
+                Menabung adalah kegiatan menyisihkan sebagian uang secara rutin untuk digunakan di masa depan. Menabung tidak harus dalam jumlah besar — konsistensi lebih penting daripada nominal yang besar sekali waktu.
+            </p>
+
+            <h3 class="detail-section-heading">Contoh Kehidupan Sehari-hari</h3>
+            <div class="detail-callout-box">
+                Alih-alih menabung Rp100.000 sekali dalam sebulan, Wulan memilih menabung Rp5.000 setiap hari karena terasa lebih ringan dan konsisten.
+            </div>
+
+            <h3 class="detail-section-heading">Yang Perlu Kamu Ingat</h3>
+            <ul class="detail-checklist">
+                <li>Menabung sedikit tapi rutin lebih efektif daripada menabung besar tapi jarang</li>
+                <li>Pisahkan uang tabungan dari uang harian agar tidak tergoda memakainya</li>
+                <li>Tentukan tujuan menabung agar lebih termotivasi</li>
+            </ul>
+
+            <h3 class="detail-section-heading">Contoh Kasus</h3>
+            <div class="detail-callout-box">
+                Karena tidak memisahkan uang tabungan, Doni selalu 'meminjam' dari tabungannya sendiri untuk jajan, sehingga targetnya tidak pernah tercapai.
+            </div>
+
+            <div class="detail-actions">
+                <button type="button" onclick="selesaikanMateri(11, 'level3-target.html')" class="btn-detail-primary">
+                    Masteri sudah diselesaikan
+                </button>
+                <a href="belajar.html" class="btn-detail-secondary">Kembali Ke Belajar</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/pengaturan.js"></script>
+    <script src="js/belajar.js"></script>
+</body>
+</html>

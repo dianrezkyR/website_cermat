@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar - CERMAT</title>
+    <link rel="stylesheet" href="dist/output.css">
+    <link rel="stylesheet" href="src/mobile_fix.css?v=20">
+</head>
+<body class="dashboard-body">
+
+    <!-- Sidebar Kiri -->
+    <aside class="sidebar">
+        <div class="sidebar-top">
+            <div class="sidebar-logo">
+                <img src="assets/image/logo.png" alt="Logo CERMAT" class="sidebar-logo-img">
+                <span class="sidebar-logo-text">CERMAT</span>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="beranda.html" class="sidebar-item">Beranda</a>
+                <a href="belajar.html" class="sidebar-item-active">Belajar</a>
+                <a href="kalkulator.html" class="sidebar-item">Kalkulator Keuangan</a>
+                <a href="progress.html" class="sidebar-item">Progres Saya</a>
+                <a href="achievement.html" class="sidebar-item">Achievement</a>
+                <a href="profil.html" class="sidebar-item">Profil</a>
+                
+            </nav>
+        </div>
+
+        <div class="sidebar-bottom">
+            <nav class="sidebar-nav">
+                <a href="pengaturan.html" class="sidebar-item">Pengaturan</a>
+                <a href="bantuan.html" class="sidebar-item">Bantuan</a>
+            </nav>
+
+            <div class="user-pill">
+                <div class="user-pill-info">
+                    <div class="user-avatar">A</div>
+                    <div>
+                        <p class="user-name">Kiki</p>
+                        <p class="user-level">Level 1</p>
+                    </div>
+                </div>
+                <a href="index.html" title="Keluar" class="btn-logout"></a>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Konten Utama Belajar -->
+    <main class="dashboard-main">
+        <div>
+            <h1 class="learn-header-title">Belajar</h1>
+            <p class="learn-header-subtitle">Ikuti materi dari level 1 hingga level 5 secara berurutan untuk membuka simulasi disetiap level</p>
+
+            <!-- Level 1 -->
+            <div class="level-badge-header">
+                <div class="level-number-circle">1</div>
+                <div>
+                    <h3 class="level-header-title">Level 1 - Dasar-Dasar Keuangan</h3>
+                    <p class="level-header-subtitle">0/4 materi selesai</p>
+                </div>
+            </div>
+
+            <!-- Card Pemasukan (Aktif -> Klik Pengarah ke level1-pemasukan.html) -->
+            <a href="level1-pemasukan.html" class="learn-card-active">
+                <div class="learn-card-info">
+                    <img src="assets/image/kalkulator_1.png" alt="Pemasukan" class="learn-card-icon">
+                    <div>
+                        <h4 class="learn-card-title-active">1 -Pemasukan</h4>
+                        <p class="learn-card-desc-active">Dari mana uang kita berasal</p>
+                    </div>
+                </div>
+                <span class="badge-percent">Mulai</span>
+            </a>
+
+            <div class="learn-card-locked">
+                <div class="learn-card-info">
+                    <img src="assets/image/kalkulator_1.png" alt="Pengeluaran" class="learn-card-icon-locked">
+                    <div>
+                        <h4 class="learn-card-title-locked">2 - Pengeluaran</h4>
+                        <p class="learn-card-desc-locked">Kemana uang kita Pergi?</p>
+                    </div>
+                </div>
+                <span class="badge-locked">Terkunci</span>
+            </div>
+
+            <div class="learn-card-locked">
+                <div class="learn-card-info">
+                    <img src="assets/image/kalkulator_1.png" alt="Saldo" class="learn-card-icon-locked">
+                    <div>
+                        <h4 class="learn-card-title-locked">3 - Saldo</h4>
+                        <p class="learn-card-desc-locked">Sisa uang yang sebenarnya</p>
+                    </div>
+                </div>
+                <span class="badge-locked">Terkunci</span>
+            </div>
+
+            <div class="learn-card-locked">
+                <div class="learn-card-info">
+                    <img src="assets/image/kalkulator_1.png" alt="Kebutuhan dan keinginan" class="learn-card-icon-locked">
+                    <div>
+                        <h4 class="learn-card-title-locked">4 - Kebutuhan dan keinginan</h4>
+                        <p class="learn-card-desc-locked">Mana yang harus di dahulukan</p>
+                    </div>
+                </div>
+                <span class="badge-locked">Terkunci</span>
+            </div>
+
+            <div class="learn-card-dashed">
+                <div class="learn-card-info">
+                    <img src="assets/image/kalkulator_1.png" alt="Latihan" class="learn-card-icon-locked">
+                    <div>
+                        <h4 class="learn-card-title-locked">Latihan : Kebutuhan vs Keinginan</h4>
+                    </div>
+                </div>
+                <span class="badge-locked">Terkunci</span>
+            </div>
+
+
+            <!-- Level 2 -->
+            <div class="level-badge-header">
+                <div class="level-number-circle">2</div>
+                <div>
+                    <h3 class="level-header-title">Level 2 - Mengatur Keuangan</h3>
+                    <p class="level-header-subtitle">0/3 materi selesai</p>
+                </div>
+            </div>
+
+            <div class="learn-card-active">
+                <div class="learn-card-info">
+                    <img src="assets/image/belajar_4.png" alt="Mengatur Pengeluaran" class="learn-card-icon">
+                    <div>
+                        <h4 class="learn-card-title-active">1 - Mengatur Pengeluaran</h4>
+                    </div>
+                </div>
+                <span class="badge-percent">Mulai</span>
+            </div>
+
+            <div class="learn-card-locked">
+                <div class="learn-card-info">
+                    <img src="assets/image/belajar_4.png" alt="Menentukan prioritas" class="learn-card-icon-locked">
+                    <div>
+                        <h4 class="learn-card-title-locked">2 - Menentukan prioritas</h4>
+                        <p class="learn-card-desc-locked">Apa yang harus di dahulukan</p>
+                    </div>
+                </div>
+                <span class="badge-locked">Terkunci</span>
+            </div>
+
+            <div class="learn-card-locked">
+                <div class="learn-card-info">
+                    <img src="assets/image/belajar_4.png" alt="Kebiasaan Keuangan" class="learn-card-icon-locked">
+                    <div>
+                        <h4 class="learn-card-title-locked">3 - Kebiasaan Keuangan</h4>
+                        <p class="learn-card-desc-locked">1/4 materi selesai</p>
+                    </div>
+                </div>
+                <span class="badge-locked">Terkunci</span>
+            </div>
+
+            <div class="learn-card-dashed">
+                <div class="learn-card-info">
+                    <img src="assets/image/belajar_4.png" alt="Latihan" class="learn-card-icon-locked">
+                    <div>
+                        <h4 class="learn-card-title-locked">Latihan : Menentukan prioritas</h4>
+                    </div>
+                </div>
+                <span class="badge-locked">Terkunci</span>
+            </div>
+
+
+            <!-- Level 3 -->
+            <div class="level-badge-header">
+                <div class="level-number-circle">3</div>
+                <div>
+                    <h3 class="level-header-title">Level 3 - Menabung dan Target</h3>
+                    <p class="level-header-subtitle">0/3 materi selesai</p>
+                </div>
+            </div>
+
+            <div class="learn-card-active">
+                <div class="learn-card-info">
+                    <img src="assets/image/belajar_2.png" alt="Menabung" class="learn-card-icon">
+                    <div>
+                        <h4 class="learn-card-title-active">1 - Menabung</h4>
+                        <p class="learn-card-desc-active">Menyisihkan untuk masa depan</p>
+                    </div>
+                </div>
+                <span class="badge-percent">Mulai</span>
+            </div>
+
+            <div class="learn-card-locked">
+                <div class="learn-card-info">
+                    <img src="assets/image/belajar_2.png" alt="Target keuangan" class="learn-card-icon-locked">
+                    <div>
+                        <h4 class="learn-card-title-locked">2 - Target keuangan</h4>
+                        <p class="learn-card-desc-locked">Menabung dengan tujuan yang jelas</p>
+                    </div>
+                </div>
+                <span class="badge-locked">Terkunci</span>
+            </div>
+
+            <div class="learn-card-locked">
+                <div class="learn-card-info">
+                    <img src="assets/image/belajar_2.png" alt="Dana darurat" class="learn-card-icon-locked">
+                    <div>
+                        <h4 class="learn-card-title-locked">3 - Dana darurat</h4>
+                        <p class="learn-card-desc-locked">Persiapan menghadapi hal tak terduga</p>
+                    </div>
+                </div>
+                <span class="badge-locked">Terkunci</span>
+            </div>
+
+            <div class="learn-card-dashed">
+                <div class="learn-card-info">
+                    <img src="assets/image/belajar_2.png" alt="Latihan" class="learn-card-icon-locked">
+                    <div>
+                        <h4 class="learn-card-title-locked">Latihan : Mengatur ulang</h4>
+                    </div>
+                </div>
+                <span class="badge-locked">Terkunci</span>
+            </div>
+
+
+            <!-- Level 4 -->
+            <div class="level-badge-header">
+                <div class="level-number-circle">4</div>
+                <div>
+                    <h3 class="level-header-title">Level 4 - Pengambilan keputusan</h3>
+                    <p class="level-header-subtitle">0/3 materi selesai</p>
+                </div>
+            </div>
+
+            <div class="learn-card-active">
+                <div class="learn-card-info">
+                    <img src="assets/image/landing_page_4.png" alt="Pengeluaran impulsif" class="learn-card-icon">
+                    <div>
+                        <h4 class="learn-card-title-active">1 - Pengeluaran impulsif</h4>
+                        <p class="learn-card-desc-active">Membeli tanpa berpikir panjang</p>
+                    </div>
+                </div>
+                <span class="badge-percent">Mulai</span>
+            </div>
+
+            <div class="learn-card-locked">
+                <div class="learn-card-info">
+                    <img src="assets/image/landing_page_4.png" alt="Membandingkan pilihan" class="learn-card-icon-locked">
+                    <div>
+                        <h4 class="learn-card-title-locked">2 - Membandingkan pilihan</h4>
+                        <p class="learn-card-desc-locked">Memilih opsi yang paling menguntungkan</p>
+                    </div>
+                </div>
+                <span class="badge-locked">Terkunci</span>
+            </div>
+
+            <div class="learn-card-locked">
+                <div class="learn-card-info">
+                    <img src="assets/image/landing_page_4.png" alt="Konsekuensi keputusan" class="learn-card-icon-locked">
+                    <div>
+                        <h4 class="learn-card-title-locked">3 - Konsekuensi keputusan</h4>
+                        <p class="learn-card-desc-locked">Setiap pilihan punya akibat</p>
+                    </div>
+                </div>
+                <span class="badge-locked">Terkunci</span>
+            </div>
+
+            <div class="learn-card-dashed">
+                <div class="learn-card-info">
+                    <img src="assets/image/landing_page_4.png" alt="Latihan" class="learn-card-icon-locked">
+                    <div>
+                        <h4 class="learn-card-title-locked">Latihan : Perencanaan keuangan</h4>
+                    </div>
+                </div>
+                <span class="badge-locked">Terkunci</span>
+            </div>
+
+
+            <!-- Level 5 (Terkunci) -->
+            <div class="level-locked-center">
+                <svg class="level-locked-icon" viewBox="0 0 24 24" fill="none" stroke="#146E65" stroke-width="2">
+                    <rect x="5" y="11" width="14" height="10" rx="2" fill="#146E65"/>
+                    <path d="M8 11V7a4 4 0 018 0v4" stroke="#146E65"/>
+                </svg>
+                <h3 class="level-header-title">Level 5 - Perencanaan Keuangan</h3>
+                <p class="level-header-subtitle">Selesaikan level sebelumnya</p>
+            </div>
+        </div>
+    </main>
+    <script src="js/pengaturan.js"></script>
+    <script src="js/belajar.js"></script>
+</body>
+</html>

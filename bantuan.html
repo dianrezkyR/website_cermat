@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bantuan - CERMAT</title>
+    <link rel="stylesheet" href="dist/output.css">
+    <link rel="stylesheet" href="src/mobile_fix.css?v=20">
+</head>
+<body class="dashboard-body">
+
+    <!-- Sidebar Kiri -->
+    <aside class="sidebar">
+        <div class="sidebar-top">
+            <div class="sidebar-logo">
+                <img src="assets/image/logo.png" alt="Logo CERMAT" class="sidebar-logo-img">
+                <span class="sidebar-logo-text">CERMAT</span>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="beranda.html" class="sidebar-item">Beranda</a>
+                <a href="belajar.html" class="sidebar-item">Belajar</a>
+                <a href="kalkulator.html" class="sidebar-item">Kalkulator Keuangan</a>
+                <a href="progress.html" class="sidebar-item">Progres Saya</a>
+                <a href="achievement.html" class="sidebar-item">Achievement</a>
+                <a href="profil.html" class="sidebar-item">Profil</a>
+            </nav>
+        </div>
+
+        <div class="sidebar-bottom">
+            <nav class="sidebar-nav">
+                <a href="pengaturan.html" class="sidebar-item">Pengaturan</a>
+                <a href="bantuan.html" class="sidebar-item-active">Bantuan</a>
+            </nav>
+
+            <div class="user-pill">
+                <div class="user-pill-info">
+                    <div class="user-avatar">A</div>
+                    <div>
+                        <p class="user-name" id="sidebar-user-name">Kiki</p>
+                        <p class="user-level">Level 1</p>
+                    </div>
+                </div>
+                <a href="index.html" title="Keluar" class="btn-logout"></a>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Konten Utama Bantuan -->
+    <main class="dashboard-main">
+        <div>
+            <h1 class="help-header-title">Bantuan</h1>
+            <p class="help-header-subtitle">Pertanyaan umum seputar penggunaan CERMAT.</p>
+
+            <div class="faq-list">
+                <!-- Pertanyaan 1 -->
+                <div class="faq-item">
+                    <button type="button" class="faq-question-btn">
+                        <span>Apa itu CERMAT?</span>
+                        <svg class="faq-arrow" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M7 10l5 5 5-5H7z"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        CERMAT adalah platform edukasi dan literasi keuangan interaktif yang dirancang untuk membantu kamu memahami cara mengelola pemasukan, pengeluaran, tabungan, hingga perencanaan keuangan masa depan secara bertahap.
+                    </div>
+                </div>
+
+                <!-- Pertanyaan 2 -->
+                <div class="faq-item">
+                    <button type="button" class="faq-question-btn">
+                        <span>Apakah simulasi memengaruhi saldo pribadi?</span>
+                        <svg class="faq-arrow" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M7 10l5 5 5-5H7z"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        Tidak. Seluruh latihan, studi kasus, dan perhitungan yang ada di dalam fitur Belajar maupun Kalkulator Keuangan hanya bersifat simulasi edukatif dan tidak terhubung ke rekening bank atau dompet digital pribadimu.
+                    </div>
+                </div>
+
+                <!-- Pertanyaan 3 -->
+                <div class="faq-item">
+                    <button type="button" class="faq-question-btn">
+                        <span>Apakah simulasi adalah uang asli?</span>
+                        <svg class="faq-arrow" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M7 10l5 5 5-5H7z"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        Bukan. Angka nominal rupiah yang digunakan dalam setiap skenario latihan dan simulasi di CERMAT hanyalah contoh virtual untuk melatih pengambilan keputusan finansialmu tanpa risiko kehilangan uang sungguhan.
+                    </div>
+                </div>
+
+                <!-- Pertanyaan 4 -->
+                <div class="faq-item">
+                    <button type="button" class="faq-question-btn">
+                        <span>Bagaimana membuat target?</span>
+                        <svg class="faq-arrow" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M7 10l5 5 5-5H7z"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        Kamu dapat membuka menu <strong>Kalkulator Keuangan</strong> di sidebar kiri, lalu pilih kartu <strong>Kalkulator Target</strong> atau <strong>Kalkulator Tabungan</strong>. Masukkan target nominal, dana yang sudah dimiliki, serta jangka waktu bulan untuk mengetahui estimasi tabungan bulananmu.
+                    </div>
+                </div>
+
+                <!-- Pertanyaan 5 -->
+                <div class="faq-item">
+                    <button type="button" class="faq-question-btn">
+                        <span>Bagaimana menghapus transaksi?</span>
+                        <svg class="faq-arrow" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M7 10l5 5 5-5H7z"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        Pada sesi simulasi atau pencatatan latihan, kamu cukup menekan ikon tempat sampah atau tombol hapus di samping daftar transaksi yang ingin dibatalkan, atau menekan tombol reset untuk mengulang perhitungan dari awal.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Sinkronisasi Tema & Nama dari Pengaturan -->
+    <script src="js/pengaturan.js"></script>
+    <!-- Logika Buka-Tutup Accordion FAQ -->
+    <script src="js/bantuan.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achievement - CERMAT</title>
+    <link rel="stylesheet" href="dist/output.css">
+    <link rel="stylesheet" href="src/mobile_fix.css?v=20">
+</head>
+<body class="dashboard-body">
+
+    <!-- Sidebar Kiri -->
+    <aside class="sidebar">
+        <div class="sidebar-top">
+            <div class="sidebar-logo">
+                <img src="assets/image/logo.png" alt="Logo CERMAT" class="sidebar-logo-img">
+                <span class="sidebar-logo-text">CERMAT</span>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="beranda.html" class="sidebar-item">Beranda</a>
+                <a href="belajar.html" class="sidebar-item">Belajar</a>
+                <a href="kalkulator.html" class="sidebar-item">Kalkulator Keuangan</a>
+                <a href="progress.html" class="sidebar-item">Progres Saya</a>
+                <a href="achievement.html" class="sidebar-item-active">Achievement</a>
+                <a href="profil.html" class="sidebar-item">Profil</a>
+            </nav>
+        </div>
+
+        <div class="sidebar-bottom">
+            <nav class="sidebar-nav">
+                <a href="pengaturan.html" class="sidebar-item">Pengaturan</a>
+                <a href="bantuan.html" class="sidebar-item">Bantuan</a>
+            </nav>
+
+            <div class="user-pill">
+                <div class="user-pill-info">
+                    <div class="user-avatar">K</div>
+                    <div>
+                        <p class="user-name">Kiki</p>
+                        <p class="user-level">Level 1</p>
+                    </div>
+                </div>
+                <a href="index.html" title="Keluar" class="btn-logout"></a>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Konten Utama Achievement -->
+    <main class="dashboard-main">
+        <div>
+            <h1 class="progress-header-title">Achievement</h1>
+            <p class="progress-header-subtitle">Kumpulkan achievement dengan menyelesaikan aktivitas belajar di CERMAT.</p>
+
+            <!-- Kontainer Grid Dinamis Achievement -->
+            <div id="achievement-grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.25rem; margin-top: 1.5rem;"></div>
+        </div>
+    </main>
+
+    <script src="js/pengaturan.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const grid = document.getElementById('achievement-grid');
+            const hasLangkahPertama = localStorage.getItem('cermat_ach_langkah_pertama') === 'true';
+
+            if (!hasLangkahPertama) {
+                grid.style.display = 'block';
+                grid.innerHTML = `
+                    <div style="background: #ffffff; border: 1px solid #E2E8F0; border-radius: 1rem; padding: 2.5rem 1.5rem; text-align: center; color: #64748B;">
+                        <p style="font-size: 2rem; margin-bottom: 0.5rem;">🏆</p>
+                        <h3 style="font-size: 1rem; font-weight: 700; color: #0F172A; margin-bottom: 0.35rem;">Belum Ada Achievement</h3>
+                        <p style="font-size: 0.875rem; margin: 0;">Selesaikan materi dan latihan di <strong>Level 1</strong> untuk membuka achievement pertamamu!</p>
+                    </div>
+                `;
+                return;
+            }
+
+            grid.innerHTML = `
+                <div style="background: #ffffff; border: 1.5px solid #99CEC7; border-radius: 1rem; padding: 1.5rem; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                        <span style="font-size: 2rem;">🎉</span>
+                        <span style="background: #E6F4F1; color: #146E65; font-size: 0.75rem; font-weight: 800; padding: 0.3rem 0.75rem; border-radius: 9999px;">+25 XP</span>
+                    </div>
+                    <h3 style="font-size: 1.05rem; font-weight: 800; color: #0F172A; margin-bottom: 0.4rem;">Langkah Pertama</h3>
+                    <p style="font-size: 0.85rem; color: #64748B; line-height: 1.5; margin: 0;">
+                        Berhasil menyelesaikan seluruh materi dasar dan latihan pada Level 1.
+                    </p>
+                </div>
+            `;
+        });
+    </script>
+</body>
+</html>

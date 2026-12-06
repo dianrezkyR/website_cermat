@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level 1: Pengeluaran - CERMAT</title>
+    <link rel="stylesheet" href="dist/output.css">
+    <link rel="stylesheet" href="src/mobile_fix.css?v=20">
+</head>
+<body class="dashboard-body">
+
+
+    <!-- Sidebar Kiri -->
+    <aside class="sidebar">
+        <div class="sidebar-top">
+            <div class="sidebar-logo">
+                <img src="assets/image/logo.png" alt="Logo CERMAT" class="sidebar-logo-img">
+                <span class="sidebar-logo-text">CERMAT</span>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="beranda.html" class="sidebar-item">Beranda</a>
+                <a href="belajar.html" class="sidebar-item-active">Belajar</a>
+                <a href="kalkulator.html" class="sidebar-item">Kalkulator Keuangan</a>
+                <a href="progress.html" class="sidebar-item">Progres Saya</a>
+                <a href="achievement.html" class="sidebar-item">Achievement</a>
+                <a href="profil.html" class="sidebar-item">Profil</a>
+                
+            </nav>
+        </div>
+
+        <div class="sidebar-bottom">
+            <nav class="sidebar-nav">
+                <a href="pengaturan.html" class="sidebar-item">Pengaturan</a>
+                <a href="bantuan.html" class="sidebar-item">Bantuan</a>
+            </nav>
+
+            <div class="user-pill">
+                <div class="user-pill-info">
+                    <div class="user-avatar">A</div>
+                    <div>
+                        <p class="user-name">Kiki</p>
+                        <p class="user-level">Level 1</p>
+                    </div>
+                </div>
+                <a href="index.html" title="Keluar" class="btn-logout"></a>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Konten Utama Detail Materi Pemasukan -->
+    <main class="dashboard-main">
+        <div>
+            <!-- Breadcrumbs Navigasi -->
+            <div class="breadcrumb-container">
+                <a href="belajar.html" class="breadcrumb-link">Belajar</a>
+                <span>&gt;</span>
+                <a href="belajar.html" class="breadcrumb-link">Level 1</a>
+                <span>&gt;</span>
+                <span class="breadcrumb-current">Pengeluaran</span>
+            </div>
+
+            <!-- Card Materi Utama -->
+            <div class="detail-card">
+                <!-- Assets Gambar Banner Pribadi Pemasukan -->
+                <img src="assets/image/level1.png" alt="Banner Pemasukan" class="detail-banner-img">
+
+                <div>
+                    <h1 class="detail-title">Pengeluaran</h1>
+                    <p class="detail-subtitle">Ke mana uang kita pergi?</p>
+                </div>
+
+                <p class="detail-paragraph">
+                    Pengeluaran adalah setiap uang yang kamu keluarkan, baik untuk kebutuhan sehari-hari, belanja, maupun investasi. Memahami pengeluaran adalah penting untuk mengelola keuangan dengan baik, karena membantu kamu mengetahui di mana uangmu digunakan dan membuat keputusan finansial yang lebih tepat.
+                </p>
+
+                <div>
+                    <h2 class="detail-section-heading">Contoh Kehidupan Sehari-hari</h2>
+                    <div class="detail-callout-box">
+                        Setiap hari Budi menghabiskan Rp15.000 untuk jajan di sekolah. Dalam sebulan (20 hari sekolah), itu setara Rp300.000 — jumlah yang cukup besar jika tidak disadari.
+                    </div>
+                </div>
+
+                <div>
+                    <h2 class="detail-section-heading">Yang Perlu Kamu Ingat</h2>
+                    <ul class="detail-checklist">
+                        <li class="detail-checklist-item">
+                            <span>✓</span>
+                            <span>Pengeluaran kecil yang berulang bisa menjadi besar dalam jangka panjang</span>
+                        </li>
+                        <li class="detail-checklist-item">
+                            <span>✓</span>
+                            <span>Bedakan pengeluaran rutin dan tidak rutin.</span>
+                        </li>
+                        <li class="detail-checklist-item">
+                            <span>✓</span>
+                            <span>Mencatat pengeluaran adalah dasar dari semua keputusan keuangan yang baik.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="detail-section-heading">Contoh Kasus</h3>
+            <div class="detail-callout-box">
+                Sari merasa uangnya selalu habis padahal pemasukannya cukup besar. Setelah mencatat selama seminggu, ternyata ia menghabiskan banyak uang untuk jajan online tanpa sadar.
+            </div>
+
+            <!-- CUKUP SATU PASANG TOMBOL INI SAJA DI DALAM KARTU -->
+            <div class="detail-actions">
+                <button type="button" onclick="selesaikanMateri(2, 'level1-saldo.html')" class="btn-detail-primary">
+                    Materi sudah diselesaikan
+                </button>
+                <a href="belajar.html" class="btn-detail-secondary">Kembali Ke Belajar</a>
+            </div>
+        </div>
+        </div>
+    </main>
+
+    <script src="js/pengaturan.js"></script>
+    <script src="js/belajar.js"></script>
+</body>
+</html>

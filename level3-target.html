@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level 3: Target Keuangan - CERMAT</title>
+    <link rel="stylesheet" href="dist/output.css">
+    <link rel="stylesheet" href="src/mobile_fix.css?v=20">
+</head>
+<body class="dashboard-body">
+
+    <!-- Sidebar Kiri -->
+    <aside class="sidebar">
+        <div class="sidebar-top">
+            <div class="sidebar-logo">
+                <img src="assets/images/logo.png" alt="Logo CERMAT" class="sidebar-logo-img">
+                <span class="sidebar-logo-text">CERMAT</span>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="beranda.html" class="sidebar-item">Beranda</a>
+                <a href="belajar.html" class="sidebar-item-active">Belajar</a>
+                <a href="kalkulator.html" class="sidebar-item">Kalkulator Keuangan</a>
+                <a href="progress.html" class="sidebar-item">Progres Saya</a>
+                <a href="achievement.html" class="sidebar-item">Achievement</a>
+                <a href="profil.html" class="sidebar-item">Profil</a>
+            </nav>
+        </div>
+        <div class="sidebar-bottom">
+            <nav class="sidebar-nav">
+                <a href="pengaturan.html" class="sidebar-item">Pengaturan</a>
+                <a href="bantuan.html" class="sidebar-item">Bantuan</a>
+            </nav>
+            <div class="user-pill">
+                <div class="user-pill-info">
+                    <div class="user-avatar">A</div>
+                    <div>
+                        <p class="user-name" id="sidebar-user-name">Kiki</p>
+                        <p class="user-level">Level 1</p>
+                    </div>
+                </div>
+                <a href="index.html" title="Keluar" class="btn-logout"></a>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Konten Utama -->
+    <main class="dashboard-main">
+        <div class="breadcrumb-nav">
+            <a href="belajar.html" class="breadcrumb-link">Belajar</a> &gt;
+            <a href="belajar.html" class="breadcrumb-link">Level 3</a> &gt;
+            <span class="breadcrumb-current">Target Keuangan</span>
+        </div>
+
+        <div class="detail-card">
+            <img src="assets/image/level 3.png" alt="Target Keuangan" class="detail-banner">
+
+            <h1 class="detail-title">Target Keuangan</h1>
+            <p class="detail-subtitle">Menabung dengan tujuan yang jelas</p>
+
+            <p class="detail-paragraph">
+                Target keuangan adalah tujuan spesifik yang ingin kamu capai melalui tabungan, misalnya membeli sepeda atau laptop. Target yang jelas — lengkap dengan nominal dan batas waktu — membuat proses menabung lebih terarah dan mudah dipantau.
+            </p>
+
+            <h3 class="detail-section-heading">Contoh Kehidupan Sehari-hari</h3>
+            <div class="detail-highlight-box">
+                Reza menargetkan menabung Rp1.200.000 dalam 6 bulan untuk membeli sepeda, artinya ia perlu menabung sekitar Rp200.000 setiap bulan.
+            </div>
+
+            <h3 class="detail-section-heading">Yang Perlu Kamu Ingat</h3>
+            <ul class="detail-checklist">
+                <li>Target yang baik memiliki nominal dan tenggat waktu yang jelas</li>
+                <li>Pecah target besar menjadi target bulanan yang lebih mudah dicapai.</li>
+                <li>Evaluasi progres target secara berkala.</li>
+            </ul>
+
+            <h3 class="detail-section-heading">Contoh Kasus</h3>
+            <div class="detail-highlight-box">
+                Lita menabung tanpa target yang jelas sehingga ia sering tergoda memakai uangnya untuk hal lain karena tidak tahu 'untuk apa' uang itu sebenarnya.
+            </div>
+
+            <div class="detail-actions">
+                <button type="button" onclick="selesaikanMateri(12, 'level3-darurat.html')" class="btn-detail-primary">
+                    Masteri sudah diselesaikan
+                </button>
+                <a href="belajar.html" class="btn-detail-secondary">Kembali Ke Belajar</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/pengaturan.js"></script>
+    <script src="js/belajar.js"></script>
+</body>
+</html>

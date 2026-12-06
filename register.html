@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buat Akun - CERMAT</title>
+    <link rel="stylesheet" href="dist/output.css">
+</head>
+<body class="auth-body">
+
+    <div class="auth-wrapper">
+        <!-- Sisi Kiri -->
+        <div class="auth-left">
+            <a href="index.html" class="auth-left-logo">
+                <img src="assets/image/logo.png" alt="Logo CERMAT" class="auth-left-logo-img">
+                <span class="auth-left-logo-text">CERMAT</span>
+            </a>
+            <h1 class="auth-left-title">
+                Kelola Keuangan, Belajar Lebih CERMAT
+            </h1>
+            <p class="auth-left-desc">
+                Pelajari konsep keuangan, latih keputusanmu, dan pahami dampak melalui pengalaman interaktif.
+            </p>
+        </div>
+
+        <!-- Sisi Kanan: Card Daftar -->
+        <div class="auth-card">
+            <h2 class="auth-card-title">Buat Akun CERMAT</h2>
+            <p class="auth-card-subtitle">Mulai Perjalanan belajar keuangan bersama CERMAT.</p>
+
+            <form id="register-form">
+                <div class="form-group">
+                    <label class="form-label">Nama</label>
+                    <input type="text" id="reg-name" placeholder="Nama lengkap" class="form-input">
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Email</label>
+                    <input type="email" id="reg-email" placeholder="nama@email.com" class="form-input">
+                </div>
+
+<div class="form-group">
+                    <label class="form-label">Password</label>
+                    <div style="position: relative; display: flex; align-items: center;">
+                        <input type="password" id="reg-password" placeholder="Minimal 6 karakter" class="form-input" style="padding-right: 2.75rem; width: 100%;">
+                        <button type="button" class="toggle-password-btn" data-target="reg-password" aria-label="Lihat Password"
+                            style="position: absolute; right: 0.85rem; background: none; border: none; cursor: pointer; color: #94A3B8; display: flex; align-items: center; padding: 0;">
+                            <!-- Icon Mata Terbuka -->
+                            <svg class="icon-eye-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                <circle cx="12" cy="12" r="3"></circle>
+                            </svg>
+                            <!-- Icon Mata Dicoret (Tersembunyi Awalnya) -->
+                            <svg class="icon-eye-closed" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
+                                <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"></path>
+                                <line x1="1" y1="1" x2="23" y2="23"></line>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Konfirmasi Password</label>
+                    <div style="position: relative; display: flex; align-items: center;">
+                        <input type="password" id="reg-confirm" placeholder="Ulangi password" class="form-input" style="padding-right: 2.75rem; width: 100%;">
+                        <button type="button" class="toggle-password-btn" data-target="reg-confirm" aria-label="Lihat Konfirmasi Password"
+                            style="position: absolute; right: 0.85rem; background: none; border: none; cursor: pointer; color: #94A3B8; display: flex; align-items: center; padding: 0;">
+                            <svg class="icon-eye-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                <circle cx="12" cy="12" r="3"></circle>
+                            </svg>
+                            <svg class="icon-eye-closed" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
+                                <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"></path>
+                                <line x1="1" y1="1" x2="23" y2="23"></line>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="terms-wrapper">
+                    <input type="checkbox" id="reg-terms" class="terms-checkbox">
+                    <label for="reg-terms" class="terms-label">
+                        Saya menyetujui penggunaan data untuk keperluan pembelajaran di CERMAT
+                    </label>
+                </div>
+
+                <button type="submit" class="btn-auth-submit" style="margin-top: 1rem;">Daftar</button>
+            </form>
+
+            <p class="auth-footer-note">
+                Sudah punya akun? 
+                <a href="login.html" class="auth-footer-link">Masuk</a>
+            </p>
+        </div>
+    </div>
+
+    <script src="js/register.js"></script>
+</body>
+</html>

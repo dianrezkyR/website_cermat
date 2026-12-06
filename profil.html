@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil - CERMAT</title>
+    <link rel="stylesheet" href="dist/output.css">
+    <link rel="stylesheet" href="src/mobile_fix.css?v=20">
+</head>
+<body class="dashboard-body">
+
+    <!-- Sidebar Kiri -->
+    <aside class="sidebar">
+        <div class="sidebar-top">
+            <div class="sidebar-logo">
+                <img src="assets/image/logo.png" alt="Logo CERMAT" class="sidebar-logo-img">
+                <span class="sidebar-logo-text">CERMAT</span>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="beranda.html" class="sidebar-item">Beranda</a>
+                <a href="belajar.html" class="sidebar-item">Belajar</a>
+                <a href="kalkulator.html" class="sidebar-item">Kalkulator Keuangan</a>
+                <a href="progress.html" class="sidebar-item">Progres Saya</a>
+                <a href="achievement.html" class="sidebar-item">Achievement</a>
+                <a href="profil.html" class="sidebar-item-active">Profil</a>
+            </nav>
+        </div>
+
+        <div class="sidebar-bottom">
+            <nav class="sidebar-nav">
+                <a href="pengaturan.html" class="sidebar-item">Pengaturan</a>
+                <a href="bantuan.html" class="sidebar-item">Bantuan</a>
+            </nav>
+
+            <div class="user-pill">
+                <div class="user-pill-info">
+                    <div class="user-avatar">K</div>
+                    <div>
+                        <p class="user-name">Kiki</p>
+                        <p class="user-level">Level 1</p>
+                    </div>
+                </div>
+                <a href="index.html" title="Keluar" class="btn-logout"></a>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Konten Utama Profil -->
+    <main class="dashboard-main">
+        <div>
+            <h1 class="profile-header-title">Profil</h1>
+            <p class="profile-header-subtitle">Pantau seluruh perkembangan belajarmu di CERMAT.</p>
+
+            <!-- Card Informasi Pengguna -->
+            <div class="profile-user-card">
+                <div id="profil-avatar" class="profile-avatar-lg">K</div>
+                <div class="profile-user-info">
+                    <h2 id="profil-name" class="profile-user-name">Kiki</h2>
+                    <p id="profil-email" class="profile-user-email">kiki@gmail.com</p>
+                    <div class="profile-badges-row">
+                        <span id="profil-badge-level" class="badge-pill-yellow">Level Belajar 0/4</span>
+                        <span id="profil-badge-materi" class="badge-pill-purple">Materi Selesai 0/13</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section Belajar Lebih CERMAT -->
+            <section style="margin-bottom: 2rem;">
+                <h2 class="dashboard-section-title">Belajar Lebih CERMAT</h2>
+
+                <div class="profile-stats-grid">
+                    <div class="profile-stat-card">
+                        <span class="profile-stat-label">Progres Belajar</span>
+                        <span id="profil-stat-progres" class="profile-stat-value">0/4</span>
+                    </div>
+
+                    <div class="profile-stat-card">
+                        <span class="profile-stat-label">Materi Selesai</span>
+                        <span id="profil-stat-materi" class="profile-stat-value">0/13</span>
+                    </div>
+
+                    <div class="profile-stat-card">
+                        <span class="profile-stat-label">Achievement</span>
+                        <span id="profil-stat-achievement" class="profile-stat-value">0</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section Download Aplikasi Mobile CERMAT -->
+            <section>
+                <h2 class="dashboard-section-title">Download Aplikasi Mobile CERMAT</h2>
+
+                <div class="profile-download-card">
+                    <h3 class="profile-download-title">Pantau seluruh perkembangan belajarmu di CERMAT.</h3>
+                    <button type="button" class="btn-playstore">Download di PlayStore</button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="js/pengaturan.js"></script>
+</body>
+</html>

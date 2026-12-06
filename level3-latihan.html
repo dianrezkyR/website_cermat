@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level 3: Latihan - CERMAT</title>
+    <link rel="stylesheet" href="dist/output.css">
+    <link rel="stylesheet" href="src/mobile_fix.css?v=20">
+</head>
+<body class="dashboard-body">
+
+    <!-- Sidebar Kiri -->
+    <aside class="sidebar">
+        <div class="sidebar-top">
+            <div class="sidebar-logo">
+                <img src="assets/images/logo.png" alt="Logo CERMAT" class="sidebar-logo-img">
+                <span class="sidebar-logo-text">CERMAT</span>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="beranda.html" class="sidebar-item">Beranda</a>
+                <a href="belajar.html" class="sidebar-item-active">Belajar</a>
+                <a href="kalkulator.html" class="sidebar-item">Kalkulator Keuangan</a>
+                <a href="progress.html" class="sidebar-item">Progres Saya</a>
+                <a href="achievement.html" class="sidebar-item">Achievement</a>
+                <a href="profil.html" class="sidebar-item">Profil</a>
+            </nav>
+        </div>
+        <div class="sidebar-bottom">
+            <nav class="sidebar-nav">
+                <a href="pengaturan.html" class="sidebar-item">Pengaturan</a>
+                <a href="bantuan.html" class="sidebar-item">Bantuan</a>
+            </nav>
+            <div class="user-pill">
+                <div class="user-pill-info">
+                    <div class="user-avatar">A</div>
+                    <div>
+                        <p class="user-name" id="sidebar-user-name">Kiki</p>
+                        <p class="user-level">Level 1</p>
+                    </div>
+                </div>
+                <a href="index.html" title="Keluar" class="btn-logout"></a>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Konten Utama Latihan Level 3 -->
+    <main class="dashboard-main">
+        <div class="breadcrumb-nav">
+            <a href="belajar.html" class="breadcrumb-link">Belajar</a> &gt;
+            <a href="belajar.html" class="breadcrumb-link">Level 3</a> &gt;
+            <span class="breadcrumb-current">Latihan</span>
+        </div>
+
+        <div class="quiz-container-card">
+            <h1 class="quiz-title">Mengatur Uang</h1>
+            <p class="quiz-subtitle">Bagikan uang virtual Rp600.000 ke tiga pos berikut. Pastikan totalnya tepat Rp600.000.</p>
+            <p class="alloc-sub-note">Total yang harus dibagi: Rp600.000</p>
+
+            <div class="alloc-form-grid">
+                <!-- Input 1 -->
+                <div class="alloc-field-group">
+                    <label for="input-kebutuhan-sekolah" class="alloc-label">Kebutuhan Sekolah</label>
+                    <input type="number" id="input-kebutuhan-sekolah" class="alloc-input" placeholder="cth : 300000" min="0">
+                </div>
+
+                <!-- Input 2 -->
+                <div class="alloc-field-group">
+                    <label for="input-tabungan" class="alloc-label">Tabungan</label>
+                    <input type="number" id="input-tabungan" class="alloc-input" placeholder="cth : 200000" min="0">
+                </div>
+
+                <!-- Input 3 -->
+                <div class="alloc-field-group">
+                    <label for="input-dana-darurat" class="alloc-label">Dana Darurat</label>
+                    <input type="number" id="input-dana-darurat" class="alloc-input" placeholder="cth : 100000" min="0">
+                </div>
+            </div>
+
+            <p id="total-alokasi-display" class="alloc-summary-text">Total dialokasikan: Rp0 dari Rp600.000</p>
+
+            <!-- Kotak Hasil Pengecekan (Hijau / Merah) -->
+            <div id="alloc-feedback" class="alloc-feedback-box"></div>
+
+            <div class="alloc-actions-row">
+                <button type="button" id="btn-periksa-alokasi" class="btn-alloc-check">Periksa Alokasi</button>
+                <a href="belajar.html" class="btn-quiz-back">Kembali</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/pengaturan.js"></script>
+    <script src="js/belajar.js"></script>
+</body>
+</html>

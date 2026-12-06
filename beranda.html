@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda - CERMAT</title>
+    <link rel="stylesheet" href="dist/output.css">
+    <link rel="stylesheet" href="src/mobile_fix.css?v=20">
+</head>
+<body class="dashboard-body">
+
+    <!-- Sidebar Kiri -->
+    <aside class="sidebar">
+        <div class="sidebar-top">
+            <div class="sidebar-logo">
+                <img src="assets/image/logo.png" alt="Logo CERMAT" class="sidebar-logo-img">
+                <span class="sidebar-logo-text">CERMAT</span>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="beranda.html" class="sidebar-item-active">Beranda</a>
+                <a href="belajar.html" class="sidebar-item">Belajar</a>
+                <a href="kalkulator.html" class="sidebar-item">Kalkulator Keuangan</a>
+                <a href="progress.html" class="sidebar-item">Progres Saya</a>
+                <a href="achievement.html" class="sidebar-item">Achievement</a>
+                <a href="profil.html" class="sidebar-item">Profil</a>
+            </nav>
+        </div>
+
+        <div class="sidebar-bottom">
+            <nav class="sidebar-nav">
+                <a href="pengaturan.html" class="sidebar-item">Pengaturan</a>
+                <a href="bantuan.html" class="sidebar-item">Bantuan</a>
+            </nav>
+
+            <div class="user-pill">
+                <div class="user-pill-info">
+                    <div class="user-avatar">A</div>
+                    <div>
+                        <p class="user-name">Kiki</p>
+                        <p class="user-level" id="sidebar-user-level">Level 1</p>
+                    </div>
+                </div>
+                <a href="index.html" title="Keluar" class="btn-logout"></a>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Konten Utama Dashboard -->
+    <main class="dashboard-main">
+        
+        <!-- Banner Card Utama -->
+        <div class="dashboard-banner">
+            <h1 class="dashboard-banner-title">
+                Belajar Mengelola keuangan dengan Lebih CERMAT
+            </h1>
+            <p class="dashboard-banner-desc">
+                Pahami konsep keuangan, latih cara mengambil keputusan, dan kembangkan kemampuan mengelola keuangan melalui pengalaman interaktif.
+            </p>
+            <button type="button" onclick="window.location.href='belajar.html'" class="btn-banner-start">Mulai Belajar</button>
+        </div>
+
+        <!-- Section 1 -->
+        <section>
+            <h2 class="dashboard-section-title">Belajar Lebih CERMAT</h2>
+            
+            <div class="grid-3-col">
+                <div class="dashboard-feature-card">
+                    <img src="assets/image/Belajar_1.png" alt="Materi Interaktif" class="dashboard-card-icon">
+                    <h3 class="dashboard-card-title">Materi Interaktif</h3>
+                    <p class="dashboard-card-desc">Pelajari konsep literasi keuangan secara bertahap</p>
+                </div>
+
+                <div class="dashboard-feature-card">
+                    <img src="assets/image/Belajar_1.png" alt="Latihan" class="dashboard-card-icon">
+                    <h3 class="dashboard-card-title">Latihan</h3>
+                    <p class="dashboard-card-desc">Uji pemahaman melalui latihan interaktif</p>
+                </div>
+
+                <div class="dashboard-feature-card">
+                    <img src="assets/image/kalkulator_1.png" alt="Kalkulator" class="dashboard-card-icon">
+                    <h3 class="dashboard-card-title">Kalkulator</h3>
+                    <p class="dashboard-card-desc">Gunakan alat bantu untuk memahami perencanaan keuangan</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Progress -->
+        <section>
+            <h2 class="dashboard-section-title">Belajar Lebih CERMAT</h2>
+            
+            <div class="progress-widget-card">
+                <div class="progress-stats-row">
+                    <div class="progress-stat-box">
+                        <p id="beranda-level-count" class="progress-stat-num">1</p>
+                        <p class="progress-stat-label">Level</p>
+                    </div>
+                    <div class="progress-stat-box">
+                        <p id="beranda-materi-count" class="progress-stat-num">0/13</p>
+                        <p class="progress-stat-label">Materi Selesai</p>
+                    </div>
+                </div>
+
+                <div class="progress-bar-container">
+                    <p class="progress-bar-label">Menuju Level</p>
+                    <div class="progress-bar-track">
+                        <div id="beranda-progress-fill" class="progress-bar-fill" style="width: 0%;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Modul Level -->
+        <section>
+            <h2 class="dashboard-section-title">Belajar Lebih CERMAT</h2>
+
+            <div class="level-list">
+                <!-- Level 1 -->
+                <div id="beranda-card-level-1" class="level-item-active" onclick="window.location.href='belajar.html'" style="cursor: pointer;">
+                    <div class="level-item-left">
+                        <img src="assets/image/Belajar_1.png" alt="Level 1" class="level-icon">
+                        <div>
+                            <h4 class="level-title-active">Level 1 - Dasar-Dasar Keuangan</h4>
+                            <p id="beranda-sub-level-1" class="level-subtitle-active">0/4 materi selesai</p>
+                        </div>
+                    </div>
+                    <span id="beranda-badge-level-1" class="badge-percent">0%</span>
+                </div>
+
+                <!-- Level 2 -->
+                <div id="beranda-card-level-2" class="level-item-locked">
+                    <div class="level-item-left">
+                        <img src="assets/image/Belajar_1.png" alt="Level 2" class="level-icon-locked">
+                        <div>
+                            <h4 class="level-title-locked">Level 2 - Mengelola Keuangan</h4>
+                            <p id="beranda-sub-level-2" class="level-subtitle-locked">0/3 materi selesai</p>
+                        </div>
+                    </div>
+                    <span id="beranda-badge-level-2" class="badge-locked">Terkunci</span>
+                </div>
+
+                <!-- Level 3 -->
+                <div id="beranda-card-level-3" class="level-item-locked">
+                    <div class="level-item-left">
+                        <img src="assets/image/Belajar_1.png" alt="Level 3" class="level-icon-locked">
+                        <div>
+                            <h4 class="level-title-locked">Level 3 - Menabung dan Target</h4>
+                            <p id="beranda-sub-level-3" class="level-subtitle-locked">0/3 materi selesai</p>
+                        </div>
+                    </div>
+                    <span id="beranda-badge-level-3" class="badge-locked">Terkunci</span>
+                </div>
+
+                <!-- Level 4 -->
+                <div id="beranda-card-level-4" class="level-item-locked">
+                    <div class="level-item-left">
+                        <img src="assets/image/Belajar_1.png" alt="Level 4" class="level-icon-locked">
+                        <div>
+                            <h4 class="level-title-locked">Level 4 - Pengambilan Keputusan</h4>
+                            <p id="beranda-sub-level-4" class="level-subtitle-locked">0/3 materi selesai</p>
+                        </div>
+                    </div>
+                    <span id="beranda-badge-level-4" class="badge-locked">Terkunci</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4 -->
+        <section>
+            <h2 class="dashboard-section-title">Mulai dari Mana?</h2>
+
+            <div class="grid-2-col">
+                <div class="dashboard-large-card" onclick="window.location.href='belajar.html'" style="cursor: pointer;">
+                    <img src="assets/image/Belajar_1.png" alt="Mulai Belajar" class="dashboard-large-card-icon">
+                    <h3 class="dashboard-card-title">Mulai Belajar</h3>
+                    <p class="dashboard-card-desc">Lanjutkan materi dari level yang sedang berjalan.</p>
+                </div>
+
+                <div class="dashboard-large-card" onclick="window.location.href='kalkulator.html'" style="cursor: pointer;">
+                    <img src="assets/image/kalkulator_1.png" alt="Coba Kalkulator" class="dashboard-large-card-icon">
+                    <h3 class="dashboard-card-title">Coba Kalkulator</h3>
+                    <p class="dashboard-card-desc">Hitung Target tabungan dan pengeluaranmu.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/pengaturan.js"></script>
+    <script src="js/beranda.js"></script>
+</body>
+</html>

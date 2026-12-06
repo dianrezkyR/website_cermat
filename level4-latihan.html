@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level 4: Latihan - CERMAT</title>
+    <link rel="stylesheet" href="dist/output.css">
+    <link rel="stylesheet" href="src/mobile_fix.css?v=20">
+</head>
+<body class="dashboard-body">
+
+    <!-- Sidebar Kiri -->
+    <aside class="sidebar">
+        <div class="sidebar-top">
+            <div class="sidebar-logo">
+                <img src="assets/images/logo.png" alt="Logo CERMAT" class="sidebar-logo-img">
+                <span class="sidebar-logo-text">CERMAT</span>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="beranda.html" class="sidebar-item">Beranda</a>
+                <a href="belajar.html" class="sidebar-item-active">Belajar</a>
+                <a href="kalkulator.html" class="sidebar-item">Kalkulator Keuangan</a>
+                <a href="progress.html" class="sidebar-item">Progres Saya</a>
+                <a href="achievement.html" class="sidebar-item">Achievement</a>
+                <a href="profil.html" class="sidebar-item">Profil</a>
+            </nav>
+        </div>
+        <div class="sidebar-bottom">
+            <nav class="sidebar-nav">
+                <a href="pengaturan.html" class="sidebar-item">Pengaturan</a>
+                <a href="bantuan.html" class="sidebar-item">Bantuan</a>
+            </nav>
+            <div class="user-pill">
+                <div class="user-pill-info">
+                    <div class="user-avatar">A</div>
+                    <div>
+                        <p class="user-name" id="sidebar-user-name">Kiki</p>
+                        <p class="user-level">Level 1</p>
+                    </div>
+                </div>
+                <a href="index.html" title="Keluar" class="btn-logout"></a>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Konten Utama Latihan Level 4 -->
+    <main class="dashboard-main">
+        <div class="breadcrumb-nav">
+            <a href="belajar.html" class="breadcrumb-link">Belajar</a> &gt;
+            <a href="belajar.html" class="breadcrumb-link">Level 4</a> &gt;
+            <span class="breadcrumb-current">Latihan</span>
+        </div>
+
+        <div class="quiz-container-card" data-next-stage="18">
+            <h1 class="quiz-title">Pengambilan Keputusan</h1>
+            <p class="quiz-subtitle">Kamu memiliki uang Rp200.000 untuk kebutuhan minggu ini. Tiba-tiba temanmu mengajak nonton bioskop seharga Rp75.000, padahal kamu masih butuh ongkos untuk lima hari ke depan.</p>
+
+            <div class="mc-quiz-list">
+                <!-- Pilihan A (Salah) -->
+                <button type="button" class="mc-option-btn" data-correct="false">
+                    <span class="mc-badge">A</span>
+                    <span class="mc-text">Ikut nonton karena tidak ingin ketinggalan momen bersama teman.</span>
+                </button>
+
+                <!-- Pilihan B (Benar) -->
+                <button type="button" class="mc-option-btn" data-correct="true">
+                    <span class="mc-badge">B</span>
+                    <span class="mc-text">Menolak ajakan dan mengutamakan ongkos untuk lima hari kedepan.</span>
+                </button>
+
+                <!-- Pilihan C (Salah) -->
+                <button type="button" class="mc-option-btn" data-correct="false">
+                    <span class="mc-badge">C</span>
+                    <span class="mc-text">Ikut nonton tapi berencana mencari pinjaman ongkos dari teman lain</span>
+                </button>
+            </div>
+
+            <div>
+                <a href="belajar.html" class="btn-mc-back">Kembali</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/pengaturan.js"></script>
+    <script src="js/belajar.js"></script>
+</body>
+</html>

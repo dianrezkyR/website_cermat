@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progres Saya - CERMAT</title>
+    <link rel="stylesheet" href="dist/output.css">
+    <link rel="stylesheet" href="src/mobile_fix.css?v=20">
+</head>
+<body class="dashboard-body">
+
+    <!-- Sidebar Kiri -->
+    <aside class="sidebar">
+        <div class="sidebar-top">
+            <div class="sidebar-logo">
+                <img src="assets/image/logo.png" alt="Logo CERMAT" class="sidebar-logo-img">
+                <span class="sidebar-logo-text">CERMAT</span>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="beranda.html" class="sidebar-item">Beranda</a>
+                <a href="belajar.html" class="sidebar-item">Belajar</a>
+                <a href="kalkulator.html" class="sidebar-item">Kalkulator Keuangan</a>
+                <a href="progress.html" class="sidebar-item-active">Progres Saya</a>
+                <a href="achievement.html" class="sidebar-item">Achievement</a>
+                <a href="profil.html" class="sidebar-item">Profil</a>
+            </nav>
+        </div>
+
+        <div class="sidebar-bottom">
+            <nav class="sidebar-nav">
+                <a href="pengaturan.html" class="sidebar-item">Pengaturan</a>
+                <a href="bantuan.html" class="sidebar-item">Bantuan</a>
+            </nav>
+
+            <div class="user-pill">
+                <div class="user-pill-info">
+                    <div class="user-avatar">K</div>
+                    <div>
+                        <p class="user-name">Kiki</p>
+                        <p class="user-level">Level 1</p>
+                    </div>
+                </div>
+                <a href="index.html" title="Keluar" class="btn-logout"></a>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Utama Progres Saya -->
+    <main class="dashboard-main">
+        <div>
+            <h1 class="progress-header-title">Progres Saya</h1>
+            <p class="progress-header-subtitle">Pantau seluruh perkembangan belajarmu di CERMAT.</p>
+
+            <!-- 3 Kotak Metrik Atas -->
+            <div class="progress-metrics-grid">
+                <div class="progress-metric-card">
+                    <span class="progress-metric-label">Total XP</span>
+                    <span id="progres-total-xp" class="progress-metric-value">0</span>
+                </div>
+
+                <div class="progress-metric-card">
+                    <span class="progress-metric-label">Level Belajar Selesai</span>
+                    <span id="progres-level-selesai" class="progress-metric-value">0/4</span>
+                </div>
+
+                <div class="progress-metric-card">
+                    <span class="progress-metric-label">Achievement</span>
+                    <span id="progres-achievement" class="progress-metric-value">0</span>
+                </div>
+            </div>
+
+            <!-- Bagian Bar Progres Per Level (4 Level) -->
+            <section style="margin-bottom: 2rem;">
+                <h2 class="dashboard-section-title">Belajar Lebih CERMAT</h2>
+
+                <div class="progress-levels-card">
+                    <div class="progress-level-row">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.4rem;">
+                            <h4 class="progress-level-title" style="margin: 0;">Level 1 — Dasar-Dasar Keuangan</h4>
+                            <span id="progres-pct-level-1" style="font-size: 0.8rem; font-weight: 700; color: #146E65;">0%</span>
+                        </div>
+                        <div class="progress-line-track">
+                            <div id="progres-bar-level-1" class="progress-line-fill" style="width: 0%; transition: width 0.4s ease;"></div>
+                        </div>
+                    </div>
+
+                    <div class="progress-level-row">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.4rem;">
+                            <h4 class="progress-level-title" style="margin: 0;">Level 2 — Mengelola Keuangan</h4>
+                            <span id="progres-pct-level-2" style="font-size: 0.8rem; font-weight: 700; color: #146E65;">0%</span>
+                        </div>
+                        <div class="progress-line-track">
+                            <div id="progres-bar-level-2" class="progress-line-fill" style="width: 0%; transition: width 0.4s ease;"></div>
+                        </div>
+                    </div>
+
+                    <div class="progress-level-row">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.4rem;">
+                            <h4 class="progress-level-title" style="margin: 0;">Level 3 — Menabung dan Target Keuangan</h4>
+                            <span id="progres-pct-level-3" style="font-size: 0.8rem; font-weight: 700; color: #146E65;">0%</span>
+                        </div>
+                        <div class="progress-line-track">
+                            <div id="progres-bar-level-3" class="progress-line-fill" style="width: 0%; transition: width 0.4s ease;"></div>
+                        </div>
+                    </div>
+
+                    <div class="progress-level-row">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.4rem;">
+                            <h4 class="progress-level-title" style="margin: 0;">Level 4 — Pengambilan Keputusan</h4>
+                            <span id="progres-pct-level-4" style="font-size: 0.8rem; font-weight: 700; color: #146E65;">0%</span>
+                        </div>
+                        <div class="progress-line-track">
+                            <div id="progres-bar-level-4" class="progress-line-fill" style="width: 0%; transition: width 0.4s ease;"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Bagian Aktivitas Terakhir (Dinamis) -->
+            <section>
+                <h2 class="dashboard-section-title">Aktivitas Terakhir</h2>
+                <div id="progres-activity-list" class="activity-card"></div>
+            </section>
+        </div>
+    </main>
+
+    <script src="js/pengaturan.js"></script>
+    <script src="js/progress.js"></script>
+</body>
+</html>

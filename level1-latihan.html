@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level 1: Latihan - CERMAT</title>
+    <link rel="stylesheet" href="dist/output.css">
+    <link rel="stylesheet" href="src/mobile_fix.css?v=20">
+</head>
+<body class="dashboard-body">
+
+    <!-- Sidebar Kiri -->
+    <aside class="sidebar">
+        <div class="sidebar-top">
+            <div class="sidebar-logo">
+                <img src="assets/images/logo.png" alt="Logo CERMAT" class="sidebar-logo-img">
+                <span class="sidebar-logo-text">CERMAT</span>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="beranda.html" class="sidebar-item">Beranda</a>
+                <a href="belajar.html" class="sidebar-item-active">Belajar</a>
+                <a href="kalkulator.html" class="sidebar-item">Kalkulator Keuangan</a>
+                <a href="progress.html" class="sidebar-item">Progres Saya</a>
+                <a href="achievement.html" class="sidebar-item">Achievement</a>
+                <a href="profil.html" class="sidebar-item">Profil</a>
+            </nav>
+        </div>
+        <div class="sidebar-bottom">
+            <nav class="sidebar-nav">
+                <a href="pengaturan.html" class="sidebar-item">Pengaturan</a>
+                <a href="bantuan.html" class="sidebar-item">Bantuan</a>
+            </nav>
+            <div class="user-pill">
+                <div class="user-pill-info">
+                    <div class="user-avatar">A</div>
+                    <div>
+                        <p class="user-name" id="sidebar-user-name">Kiki</p>
+                        <p class="user-level">Level 1</p>
+                    </div>
+                </div>
+                <a href="index.html" title="Keluar" class="btn-logout"></a>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Konten Utama Latihan -->
+    <main class="dashboard-main">
+        <div class="breadcrumb-nav">
+            <a href="belajar.html" class="breadcrumb-link">Belajar</a> &gt;
+            <a href="belajar.html" class="breadcrumb-link">Level 1</a> &gt;
+            <span class="breadcrumb-current">Latihan</span>
+        </div>
+
+        <div class="quiz-container-card">
+            <h1 class="quiz-title">Kebutuhan dan Keinginan</h1>
+            <p class="quiz-subtitle">Kelompokkan setiap item ke dalam kategori yang tepat: Kebutuhan atau Keinginan.</p>
+
+            <div class="quiz-list">
+                <!-- Soal 1: Buku pelajaran (Kebutuhan) -->
+                <div class="quiz-item-row" data-answer="Kebutuhan">
+                    <div class="quiz-item-left">
+                        <div class="quiz-item-icon">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#94A3B8">
+                                <path d="M12 3L2 19h20L12 3zm0 4.8L17.5 17h-11L12 7.8z"/>
+                            </svg>
+                        </div>
+                        <span class="quiz-item-text">Buku pelajaran</span>
+                    </div>
+                    <div class="quiz-options">
+                        <button type="button" class="btn-quiz-opt" data-choice="Kebutuhan">Kebutuhan</button>
+                        <button type="button" class="btn-quiz-opt" data-choice="Keinginan">Keinginan</button>
+                    </div>
+                </div>
+
+                <!-- Soal 2: Sepatu sekolah yang sudah rusak (Kebutuhan) -->
+                <div class="quiz-item-row" data-answer="Kebutuhan">
+                    <div class="quiz-item-left">
+                        <div class="quiz-item-icon">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#94A3B8">
+                                <path d="M12 3L2 19h20L12 3zm0 4.8L17.5 17h-11L12 7.8z"/>
+                            </svg>
+                        </div>
+                        <span class="quiz-item-text">Sepatu sekolah yang sudah rusak</span>
+                    </div>
+                    <div class="quiz-options">
+                        <button type="button" class="btn-quiz-opt" data-choice="Kebutuhan">Kebutuhan</button>
+                        <button type="button" class="btn-quiz-opt" data-choice="Keinginan">Keinginan</button>
+                    </div>
+                </div>
+
+                <!-- Soal 3: Game terbaru (Keinginan) -->
+                <div class="quiz-item-row" data-answer="Keinginan">
+                    <div class="quiz-item-left">
+                        <div class="quiz-item-icon">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#94A3B8">
+                                <path d="M12 3L2 19h20L12 3zm0 4.8L17.5 17h-11L12 7.8z"/>
+                            </svg>
+                        </div>
+                        <span class="quiz-item-text">Game terbaru</span>
+                    </div>
+                    <div class="quiz-options">
+                        <button type="button" class="btn-quiz-opt" data-choice="Kebutuhan">Kebutuhan</button>
+                        <button type="button" class="btn-quiz-opt" data-choice="Keinginan">Keinginan</button>
+                    </div>
+                </div>
+
+                <!-- Soal 4: Makan siang (Kebutuhan) -->
+                <div class="quiz-item-row" data-answer="Kebutuhan">
+                    <div class="quiz-item-left">
+                        <div class="quiz-item-icon">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#94A3B8">
+                                <path d="M12 3L2 19h20L12 3zm0 4.8L17.5 17h-11L12 7.8z"/>
+                            </svg>
+                        </div>
+                        <span class="quiz-item-text">Makan siang</span>
+                    </div>
+                    <div class="quiz-options">
+                        <button type="button" class="btn-quiz-opt" data-choice="Kebutuhan">Kebutuhan</button>
+                        <button type="button" class="btn-quiz-opt" data-choice="Keinginan">Keinginan</button>
+                    </div>
+                </div>
+
+                <!-- Soal 5: Headset gaming edisi terbatas (Keinginan) -->
+                <div class="quiz-item-row" data-answer="Keinginan">
+                    <div class="quiz-item-left">
+                        <div class="quiz-item-icon">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#94A3B8">
+                                <path d="M12 3L2 19h20L12 3zm0 4.8L17.5 17h-11L12 7.8z"/>
+                            </svg>
+                        </div>
+                        <span class="quiz-item-text">Headset gaming edisi terbatas</span>
+                    </div>
+                    <div class="quiz-options">
+                        <button type="button" class="btn-quiz-opt" data-choice="Kebutuhan">Kebutuhan</button>
+                        <button type="button" class="btn-quiz-opt" data-choice="Keinginan">Keinginan</button>
+                    </div>
+                </div>
+
+                <!-- Soal 6: Ongkos transportasi ke sekolah (Kebutuhan) -->
+                <div class="quiz-item-row" data-answer="Kebutuhan">
+                    <div class="quiz-item-left">
+                        <div class="quiz-item-icon">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="#94A3B8">
+                                <path d="M12 3L2 19h20L12 3zm0 4.8L17.5 17h-11L12 7.8z"/>
+                            </svg>
+                        </div>
+                        <span class="quiz-item-text">Ongkos transportasi ke sekolah</span>
+                    </div>
+                    <div class="quiz-options">
+                        <button type="button" class="btn-quiz-opt" data-choice="Kebutuhan">Kebutuhan</button>
+                        <button type="button" class="btn-quiz-opt" data-choice="Keinginan">Keinginan</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quiz-footer-actions">
+                <button type="button" id="btn-periksa-jawaban" class="btn-quiz-check">Periksa Jawaban</button>
+                <a href="belajar.html" class="btn-quiz-back">Kembali</a>
+            </div>
+        </div>
+
+        <!-- Modal Pop-up Achievement "Materi Selesai!" (Muncul saat Level 1 pertama kali selesai) -->
+    <div id="modal-achievement-level1" class="achievement-modal-overlay">
+        <div class="achievement-modal-card">
+            <div class="achievement-confetti-icon">🎉</div>
+            <h2 class="achievement-modal-title">Materi Selesai!</h2>
+            <p class="achievement-modal-desc">
+                Kamu mendapatkan +50 XP. Kamu juga membuka achievement baru:<br>
+                Langkah Pertama
+            </p>
+            <div class="achievement-modal-footer">
+                <a href="belajar.html" id="btn-lanjutkan-level1" class="btn-achievement-next">Lanjutkan</a>
+            </div>
+        </div>
+    </div>
+    </main>
+
+    <script src="js/pengaturan.js"></script>
+    <script src="js/belajar.js"></script>
+</body>
+</html>
