@@ -1,1 +1,1 @@
-const API_URL = "https://saints-wishlist-were-mathematics.trycloudflare.com"; // Ganti dengan URL server PHP Anda
+const API_URL = "https://cermat-api.dianrezkyramdhani1610.workers.dev";
