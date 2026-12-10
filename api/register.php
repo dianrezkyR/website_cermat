@@ -19,7 +19,6 @@ if (empty($nama) || empty($email) || strlen($password) < 6) {
 }
 
 try {
-    // Cek apakah email sudah terdaftar
     $stmtCek = $pdo->prepare("SELECT id FROM users WHERE email = ?");
     $stmtCek->execute([$email]);
     if ($stmtCek->fetch()) {
@@ -28,19 +27,18 @@ try {
         exit;
     }
 
-    // Enkripsi password & simpan user baru
     $hashedPassword = password_hash($password, PASSWORD_DEFAULT);
-    $stmtInsert = $pdo->prepare("INSERT INTO users (nama, email, password, learning_stage, xp) VALUES (?, ?, ?, 1, 0)");
+    $stmtInsert = $pdo->prepare("INSERT INTO users (nama, email, password, learning_stage, xp) VALUES (?, ?, ?, 1, 0) RETURNING id");
     $stmtInsert->execute([$nama, $email, $hashedPassword]);
 
-    $newUserId = $pdo->lastInsertId();
+    $newUserId = (int)$stmtInsert->fetchColumn();
     $_SESSION['user_id'] = $newUserId;
 
     echo json_encode([
         'status' => 'success',
         'message' => 'Registrasi berhasil',
         'user' => [
-            'id' => (int)$newUserId,
+            'id' => $newUserId,
             'nama' => $nama,
             'email' => $email,
             'learning_stage' => 1,

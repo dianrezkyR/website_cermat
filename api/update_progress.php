@@ -50,7 +50,7 @@ try {
 
     $isNewAchievement = false;
     if (!empty($achievementCode)) {
-        $stmtInsertAch = $pdo->prepare("INSERT IGNORE INTO user_achievements (user_id, achievement_code) VALUES (?, ?)");
+        $stmtInsertAch = $pdo->prepare("INSERT INTO user_achievements (user_id, achievement_code) VALUES (?, ?) ON CONFLICT (user_id, achievement_code) DO NOTHING");
         $stmtInsertAch->execute([$userId, $achievementCode]);
         if ($stmtInsertAch->rowCount() > 0) {
             $isNewAchievement = true;

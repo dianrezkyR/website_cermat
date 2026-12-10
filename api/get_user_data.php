@@ -22,13 +22,11 @@ try {
 
     $userId = (int)$user['id'];
 
-    // Ambil daftar achievement
     $stmtAch = $pdo->prepare("SELECT achievement_code FROM user_achievements WHERE user_id = ?");
     $stmtAch->execute([$userId]);
     $achievements = $stmtAch->fetchAll(PDO::FETCH_COLUMN);
 
-    // Ambil riwayat aktivitas terakhir
-    $stmtAct = $pdo->prepare("SELECT title, xp, UNIX_TIMESTAMP(created_at) * 1000 AS timestamp FROM user_activities WHERE user_id = ? ORDER BY id DESC LIMIT 20");
+    $stmtAct = $pdo->prepare("SELECT title, xp, FLOOR(EXTRACT(EPOCH FROM created_at) * 1000) AS timestamp FROM user_activities WHERE user_id = ? ORDER BY id DESC LIMIT 20");
     $stmtAct->execute([$userId]);
     $activities = $stmtAct->fetchAll();
 
