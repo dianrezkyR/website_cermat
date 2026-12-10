@@ -1,1 +1,1 @@
-const API_URL = "https://reserves-choir-interactive-relevant.trycloudflare.com  ";
+const API_URL = "https://lounge-installations-proudly-badge.trycloudflare.com   ";
