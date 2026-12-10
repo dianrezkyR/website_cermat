@@ -1,1 +1,1 @@
-const API_URL = "https://cermat-api.dianrezkyramdhani1610.workers.dev";
+const API_URL = "https://reserves-choir-interactive-relevant.trycloudflare.com  ";
