@@ -1,1 +1,1 @@
-const API_URL = "https://lounge-installations-proudly-badge.trycloudflare.com   ";
+const API_URL = "https://except-established-mega-icons.trycloudflare.com";
